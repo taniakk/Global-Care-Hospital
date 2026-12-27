@@ -1,0 +1,1767 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Global Care Hospital | Advanced Healthcare With Compassion</title>
+  <meta name="description"
+    content="Global Care Hospital offers advanced medical care, expert doctors, modern facilities and compassionate healthcare in Virar.">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: '#173B50',
+            medical: '#2C86A5',
+            green: '#83B947',
+            red: '#E65359',
+            mist: '#F2F7FA',
+            ink: '#243746'
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            heading: ['Plus Jakarta Sans', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+  
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script> 
+  <style>
+    * {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: #243746;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    .navbar {
+      transition: all .35s ease;
+    }
+
+    .navbar.scrolled {
+      background: rgba(255, 255, 255, .97);
+      box-shadow: 0 8px 30px rgba(23, 59, 80, .09);
+      backdrop-filter: blur(16px);
+    }
+
+    .hero {
+      background:
+        linear-gradient(90deg, rgba(13, 43, 61, .94) 0%, rgba(13, 43, 61, .82) 43%, rgba(13, 43, 61, .12) 100%),
+        url('https://ik.imagekit.io/iuiy6mihw/global%20care/globalcare_home.jpeg');
+      background-size: cover;
+      background-position: center;
+    }
+
+    .section-label {
+      color: #2C86A5;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+    }
+
+    .speciality-card {
+      transition: .35s ease;
+      border: 1px solid #e7eef2;
+    }
+
+    .speciality-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 18px 45px rgba(23, 59, 80, .11);
+      border-color: #b8dce8;
+    }
+
+    .icon-box {
+      transition: .3s ease;
+    }
+
+    .speciality-card:hover .icon-box {
+      background: #173B50;
+      color: white;
+      transform: rotate(-5deg);
+    }
+
+    .image-zoom img {
+      transition: transform .7s ease;
+    }
+
+    .image-zoom:hover img {
+      transform: scale(1.07);
+    }
+
+    .appointment-input {
+      width: 100%;
+      border: 1px solid #dce6ec;
+      background: #f8fbfc;
+      border-radius: 10px;
+      padding: 14px 15px;
+      outline: none;
+      font-size: 13px;
+      transition: .25s;
+    }
+
+    .appointment-input:focus {
+      border-color: #2C86A5;
+      box-shadow: 0 0 0 3px rgba(44, 134, 165, .10);
+      background: white;
+    }
+
+    .green-line {
+      width: 48px;
+      height: 4px;
+      border-radius: 10px;
+      background: #83B947;
+    }
+
+    .mobile-link {
+      display: block;
+      padding: 13px 12px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .mobile-link:hover {
+      background: #F2F7FA;
+      color: #2C86A5;
+    }
+
+    @media(max-width: 767px) {
+      .hero {
+        background:
+          linear-gradient(90deg, rgba(13, 43, 61, .91), rgba(13, 43, 61, .66)),
+          url('https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=1000&q=85');
+        background-position: center;
+      }
+    }
+  </style>
+</head>
+
+<body class="bg-white">
+
+
+  <!-- NAVBAR -->
+  <header id="navbar" class="navbar fixed  left-0 w-full z-50 bg-white">
+    <div class="max-w-7xl mx-auto px-5 lg:px-6">
+      <div class="h-[82px] flex justify-between items-center">
+
+        <a href="#" class="flex items-center shrink-0">
+          <img src="https://ik.imagekit.io/iuiy6mihw/global%20care/global_care_logo.jpeg" alt="Global Care Hospital"
+            class="h-[60px] md:h-[68px] w-auto object-contain">
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-7 text-[13px] font-semibold text-navy">
+          <a href="#" class="text-medical">Home</a>
+          <a href="#about" class="hover:text-medical transition">About Us</a>
+          <a href="#specialities" class="hover:text-medical transition">Specialities</a>
+          <a href="#facilities" class="hover:text-medical transition">Facilities</a>
+          <a href="#packages" class="hover:text-medical transition">Health Packages</a>
+          <a href="#gallery" class="hover:text-medical transition">Gallery</a>
+          <a href="#contact" class="hover:text-medical transition">Contact</a>
+        </nav>
+
+        <div class="hidden lg:flex items-center gap-4">
+          <a href="tel:+919156005885" class="text-navy text-sm font-bold">
+            <i class="fa-solid fa-phone-volume text-green mr-2"></i>Emergency
+          </a>
+          <a href="#appointment"
+            class="bg-navy text-white px-5 py-3 rounded-full text-xs font-bold hover:bg-medical transition">
+            Book Appointment <i class="fa-solid fa-arrow-right ml-2"></i>
+          </a>
+        </div>
+
+        <button id="menuBtn" aria-label="Open navigation" aria-expanded="false"
+          class="lg:hidden w-11 h-11 rounded-xl bg-mist text-navy text-xl flex items-center justify-center">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+
+      <!-- MOBILE MENU -->
+      <div id="mobileMenu" class="hidden lg:hidden pb-5 bg-white">
+        <div class="border-t border-slate-100 pt-3">
+          <a href="#" class="mobile-link">Home</a>
+          <a href="#about" class="mobile-link">About Us</a>
+          <a href="#specialities" class="mobile-link">Specialities</a>
+          <a href="#facilities" class="mobile-link">Facilities</a>
+          <a href="#packages" class="mobile-link">Health Packages</a>
+          <a href="#gallery" class="mobile-link">Gallery</a>
+          <a href="#contact" class="mobile-link">Contact</a>
+          <a href="#appointment" class="block mt-3 text-center bg-navy text-white py-3 rounded-xl text-sm font-bold">
+            Book Appointment <i class="fa-solid fa-arrow-right ml-2"></i>
+          </a>
+          <a href="tel:+919156005885"
+            class="block mt-3 text-center bg-red text-white py-3 rounded-xl text-sm font-bold">
+            <i class="fa-solid fa-phone mr-2"></i>Emergency Assistance
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero min-h-[690px] md:min-h-[740px] flex items-center relative pt-24 md:pt-20">
+    <div class="max-w-7xl mx-auto w-full px-6 py-20">
+      <div class="max-w-[680px]" data-aos="fade-up" data-aos-duration="1100">
+
+        <div
+          class="inline-flex items-center gap-3 border border-white/25 bg-white/10 backdrop-blur-md rounded-full px-4 py-2 mb-7">
+          <span class="w-2 h-2 rounded-full bg-green animate-pulse"></span>
+          <span class="text-white text-[10px] md:text-xs tracking-[2px] font-bold uppercase">Your Health. Our
+            Commitment.</span>
+        </div>
+
+        <h1 class="text-white text-4xl sm:text-5xl lg:text-[66px] leading-[1.13] font-extrabold tracking-tight">
+          Advanced Care.<br>
+          <span class="text-[#A9D66E]">A Healthier</span> Tomorrow.
+        </h1>
+
+        <p class="text-white/75 text-sm md:text-base leading-8 mt-7 max-w-xl">
+          Experience modern healthcare backed by medical expertise, advanced technology and a compassionate approach to
+          every patient.
+        </p>
+
+        <div class="flex flex-wrap gap-4 mt-9">
+          <a href="#appointment"
+            class="bg-green text-navy px-7 py-4 rounded-full text-sm font-extrabold hover:bg-white transition">
+            Book An Appointment <i class="fa-solid fa-arrow-right ml-2"></i>
+          </a>
+          <a href="#specialities"
+            class="border border-white/60 text-white px-7 py-4 rounded-full text-sm font-bold hover:bg-white hover:text-navy transition">
+            Explore Specialities
+          </a>
+        </div>
+
+        <div class="flex flex-wrap gap-7 mt-14 pt-8 border-t border-white/20">
+          <div>
+            <p class="text-white text-2xl font-extrabold">35+</p>
+            <p class="text-white/60 text-[11px] mt-1">Medical Specialities</p>
+          </div>
+          <div class="w-px bg-white/25"></div>
+          <div>
+            <p class="text-white text-2xl font-extrabold">20+</p>
+            <p class="text-white/60 text-[11px] mt-1">Expert Doctors</p>
+          </div>
+          <div class="w-px bg-white/25"></div>
+          <div>
+            <p class="text-white text-2xl font-extrabold">24/7</p>
+            <p class="text-white/60 text-[11px] mt-1">Emergency Support</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="absolute bottom-0 right-0 w-1/3 h-1/2 bg-green/10 blur-[100px] pointer-events-none"></div>
+  </section>
+
+  <!-- QUICK SERVICES STRIP -->
+  <section class="relative z-10 -mt-1 bg-white">
+    <div class="max-w-7xl mx-auto px-5">
+      <div
+        class="grid grid-cols-2 lg:grid-cols-4 border border-slate-100 shadow-[0_12px_45px_rgba(23,59,80,.07)] rounded-2xl overflow-hidden -translate-y-7 bg-white">
+
+        <a href="#specialities"
+          class="p-5 md:p-7 flex items-center gap-4 border-r border-b lg:border-b-0 border-slate-100 hover:bg-mist transition">
+          <div class="w-12 h-12 shrink-0 rounded-xl bg-[#E8F4F7] text-medical flex items-center justify-center text-xl">
+            <i class="fa-solid fa-heart-pulse"></i>
+          </div>
+          <div>
+            <h3 class="text-sm font-bold text-navy">Expert Care</h3>
+            <p class="text-[11px] text-slate-500 mt-1">Specialist Doctors</p>
+          </div>
+        </a>
+
+        <a href="#facilities"
+          class="p-5 md:p-7 flex items-center gap-4 lg:border-r border-b lg:border-b-0 border-slate-100 hover:bg-mist transition">
+          <div class="w-12 h-12 shrink-0 rounded-xl bg-[#EEF5E6] text-green flex items-center justify-center text-xl">
+            <i class="fa-solid fa-microscope"></i>
+          </div>
+          <div>
+            <h3 class="text-sm font-bold text-navy">Modern Diagnostics</h3>
+            <p class="text-[11px] text-slate-500 mt-1">Advanced Technology</p>
+          </div>
+        </a>
+
+        <a href="tel:+919156005885"
+          class="p-5 md:p-7 flex items-center gap-4 border-r border-slate-100 hover:bg-mist transition">
+          <div class="w-12 h-12 shrink-0 rounded-xl bg-[#FCEDEE] text-red flex items-center justify-center text-xl">
+            <i class="fa-solid fa-truck-medical"></i>
+          </div>
+          <div>
+            <h3 class="text-sm font-bold text-navy">Emergency Care</h3>
+            <p class="text-[11px] text-slate-500 mt-1">Available 24/7</p>
+          </div>
+        </a>
+
+        <a href="#appointment" class="p-5 md:p-7 flex items-center gap-4 hover:bg-mist transition">
+          <div class="w-12 h-12 shrink-0 rounded-xl bg-[#E8F4F7] text-medical flex items-center justify-center text-xl">
+            <i class="fa-solid fa-calendar-check"></i>
+          </div>
+          <div>
+            <h3 class="text-sm font-bold text-navy">Easy Booking</h3>
+            <p class="text-[11px] text-slate-500 mt-1">Quick Appointments</p>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-20 md:py-28 bg-white overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-14 lg:gap-20 items-center">
+
+      <div class="relative" data-aos="fade-right">
+        <div class="rounded-[28px] overflow-hidden h-[390px] md:h-[520px]">
+          <img src="https://ik.imagekit.io/iuiy6mihw/global%20care/globalcare_home.jpeg"
+            class="w-full h-full object-cover" alt="Modern hospital reception">
+        </div>
+
+        <div class="absolute -bottom-7 -right-3 md:-right-7 bg-white shadow-xl rounded-2xl p-5 md:p-7 max-w-[240px]">
+          <div class="w-11 h-11 rounded-xl bg-[#EEF5E6] text-green flex items-center justify-center text-xl mb-4">
+            <i class="fa-solid fa-hand-holding-heart"></i>
+          </div>
+          <h3 class="text-navy font-extrabold text-lg">Care Beyond Treatment</h3>
+          <p class="text-slate-500 text-xs leading-6 mt-2">Putting patients and their well-being at the heart of
+            everything we do.</p>
+        </div>
+
+        <div class="absolute -top-5 -left-5 w-24 h-24 border-[10px] border-green/20 rounded-full -z-10"></div>
+      </div>
+
+      <div data-aos="fade-left">
+        <span class="section-label">About Global Care Hospital</span>
+        <div class="green-line mt-4 mb-6"></div>
+
+        <h2 class="text-3xl md:text-5xl text-navy font-extrabold leading-tight">
+          Healthcare That Puts <span class="text-medical">People First.</span>
+        </h2>
+
+        <p class="text-slate-500 text-sm leading-8 mt-6">
+          Global Care Hospital is committed to delivering quality healthcare through medical expertise, modern
+          infrastructure and compassionate patient care. We bring together experienced medical professionals and
+          advanced healthcare facilities to support patients at every stage of their health journey.
+        </p>
+
+        <p class="text-slate-500 text-sm leading-8 mt-4">
+          Our approach combines accurate diagnosis, personalized treatment and a supportive environment to make every
+          patient feel confident and cared for.
+        </p>
+
+        <div class="grid grid-cols-2 gap-5 mt-8">
+          <div class="flex gap-3 items-start">
+            <i class="fa-solid fa-circle-check text-green text-xl mt-1"></i>
+            <div>
+              <h4 class="font-bold text-navy text-sm">Patient-First Care</h4>
+              <p class="text-xs text-slate-500 mt-1 leading-5">Care with compassion and respect.</p>
+            </div>
+          </div>
+          <div class="flex gap-3 items-start">
+            <i class="fa-solid fa-circle-check text-green text-xl mt-1"></i>
+            <div>
+              <h4 class="font-bold text-navy text-sm">Advanced Facilities</h4>
+              <p class="text-xs text-slate-500 mt-1 leading-5">Modern healthcare infrastructure.</p>
+            </div>
+          </div>
+          <div class="flex gap-3 items-start">
+            <i class="fa-solid fa-circle-check text-green text-xl mt-1"></i>
+            <div>
+              <h4 class="font-bold text-navy text-sm">Expert Specialists</h4>
+              <p class="text-xs text-slate-500 mt-1 leading-5">Multidisciplinary medical expertise.</p>
+            </div>
+          </div>
+          <div class="flex gap-3 items-start">
+            <i class="fa-solid fa-circle-check text-green text-xl mt-1"></i>
+            <div>
+              <h4 class="font-bold text-navy text-sm">24/7 Emergency</h4>
+              <p class="text-xs text-slate-500 mt-1 leading-5">Support when it matters most.</p>
+            </div>
+          </div>
+        </div>
+
+        <a href="#appointment"
+          class="inline-flex items-center gap-3 bg-navy text-white rounded-full px-7 py-4 text-sm font-bold mt-9 hover:bg-medical transition">
+          Know More About Us <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPECIALITIES -->
+  <section id="specialities" class="py-20 md:py-28 bg-mist">
+    <div class="max-w-7xl mx-auto px-6">
+
+      <div class="flex flex-col md:flex-row justify-between md:items-end gap-5 mb-12">
+        <div data-aos="fade-up">
+          <span class="section-label">Medical Expertise</span>
+          <div class="green-line mt-4 mb-5"></div>
+          <h2 class="text-3xl md:text-5xl text-navy font-extrabold">
+            Our Medical <span class="text-medical">Specialities</span>
+          </h2>
+          <p class="text-slate-500 text-sm mt-4 max-w-xl leading-7">
+            Comprehensive healthcare across multiple medical disciplines, supported by expert diagnosis and personalized
+            treatment.
+          </p>
+        </div>
+        <a href="#appointment" class="text-medical font-bold text-sm hover:text-navy transition whitespace-nowrap">
+          Explore All Specialities <i class="fa-solid fa-arrow-right ml-2"></i>
+        </a>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+
+        <div class="speciality-card bg-white rounded-2xl p-7" data-aos="fade-up">
+          <div
+            class="icon-box w-14 h-14 rounded-2xl bg-[#E8F4F7] text-medical flex items-center justify-center text-2xl">
+            <i class="fa-solid fa-heart-pulse"></i>
+          </div>
+          <h3 class="text-lg font-extrabold text-navy mt-6">Cardiology</h3>
+          <p class="text-xs text-medical font-semibold mt-2">Advanced Heart Care</p>
+          <p class="text-slate-500 text-xs leading-6 mt-4">Advanced diagnosis and treatment for heart and cardiovascular
+            conditions.</p>
+          <a href="#appointment" class="inline-flex items-center gap-2 text-xs font-bold text-navy mt-6">Know More <i
+              class="fa-solid fa-arrow-right text-medical"></i></a>
+        </div>
+
+        <div class="speciality-card bg-white rounded-2xl p-7" data-aos="fade-up" data-aos-delay="80">
+          <div class="icon-box w-14 h-14 rounded-2xl bg-[#EEF5E6] text-green flex items-center justify-center text-2xl">
+            <i class="fa-solid fa-brain"></i>
+          </div>
+          <h3 class="text-lg font-extrabold text-navy mt-6">Neurology</h3>
+          <p class="text-xs text-medical font-semibold mt-2">Brain & Nerve Care</p>
+          <p class="text-slate-500 text-xs leading-6 mt-4">Specialized care for neurological conditions, stroke and
+            nerve disorders.</p>
+          <a href="#appointment" class="inline-flex items-center gap-2 text-xs font-bold text-navy mt-6">Know More <i
+              class="fa-solid fa-arrow-right text-medical"></i></a>
+        </div>
+
+        <div class="speciality-card bg-white rounded-2xl p-7" data-aos="fade-up" data-aos-delay="160">
+          <div
+            class="icon-box w-14 h-14 rounded-2xl bg-[#E8F4F7] text-medical flex items-center justify-center text-2xl">
+            <i class="fa-solid fa-bone"></i>
+          </div>
+          <h3 class="text-lg font-extrabold text-navy mt-6">Orthopedics</h3>
+          <p class="text-xs text-medical font-semibold mt-2">Bone & Joint Care</p>
+          <p class="text-slate-500 text-xs leading-6 mt-4">Diagnosis and treatment for joint, bone, muscle and sports
+            injuries.</p>
+          <a href="#appointment" class="inline-flex items-center gap-2 text-xs font-bold text-navy mt-6">Know More <i
+              class="fa-solid fa-arrow-right text-medical"></i></a>
+        </div>
+
+        <div class="speciality-card bg-white rounded-2xl p-7" data-aos="fade-up" data-aos-delay="240">
+          <div class="icon-box w-14 h-14 rounded-2xl bg-[#FCEDEE] text-red flex items-center justify-center text-2xl">
+            <i class="fa-solid fa-lungs"></i>
+          </div>
+          <h3 class="text-lg font-extrabold text-navy mt-6">Pulmonology</h3>
+          <p class="text-xs text-medical font-semibold mt-2">Respiratory Care</p>
+          <p class="text-slate-500 text-xs leading-6 mt-4">Expert evaluation and management of lung and respiratory
+            conditions.</p>
+          <a href="#appointment" class="inline-flex items-center gap-2 text-xs font-bold text-navy mt-6">Know More <i
+              class="fa-solid fa-arrow-right text-medical"></i></a>
+        </div>
+
+        <div class="speciality-card bg-white rounded-2xl p-7" data-aos="fade-up">
+          <div class="icon-box w-14 h-14 rounded-2xl bg-[#FCEDEE] text-red flex items-center justify-center text-2xl">
+            <i class="fa-solid fa-ribbon"></i>
+          </div>
+          <h3 class="text-lg font-extrabold text-navy mt-6">Oncology</h3>
+          <p class="text-xs text-medical font-semibold mt-2">Cancer Care</p>
+          <p class="text-slate-500 text-xs leading-6 mt-4">Comprehensive cancer evaluation, treatment and supportive
+            care.</p>
+          <a href="#appointment" class="inline-flex items-center gap-2 text-xs font-bold text-navy mt-6">Know More <i
+              class="fa-solid fa-arrow-right text-medical"></i></a>
+        </div>
+
+        <div class="speciality-card bg-white rounded-2xl p-7" data-aos="fade-up" data-aos-delay="80">
+          <div class="icon-box w-14 h-14 rounded-2xl bg-[#EEF5E6] text-green flex items-center justify-center text-2xl">
+            <i class="fa-solid fa-child-reaching"></i>
+          </div>
+          <h3 class="text-lg font-extrabold text-navy mt-6">Pediatrics</h3>
+          <p class="text-xs text-medical font-semibold mt-2">Child Healthcare</p>
+          <p class="text-slate-500 text-xs leading-6 mt-4">Healthcare for children, including vaccinations and growth
+            monitoring.</p>
+          <a href="#appointment" class="inline-flex items-center gap-2 text-xs font-bold text-navy mt-6">Know More <i
+              class="fa-solid fa-arrow-right text-medical"></i></a>
+        </div>
+
+        <div class="speciality-card bg-white rounded-2xl p-7" data-aos="fade-up" data-aos-delay="160">
+          <div class="icon-box w-14 h-14 rounded-2xl bg-[#FCEDEE] text-red flex items-center justify-center text-2xl">
+            <i class="fa-solid fa-person-pregnant"></i>
+          </div>
+          <h3 class="text-lg font-extrabold text-navy mt-6">Gynecology</h3>
+          <p class="text-xs text-medical font-semibold mt-2">Women's Healthcare</p>
+          <p class="text-slate-500 text-xs leading-6 mt-4">Women's health, reproductive healthcare and maternity
+            services.</p>
+          <a href="#appointment" class="inline-flex items-center gap-2 text-xs font-bold text-navy mt-6">Know More <i
+              class="fa-solid fa-arrow-right text-medical"></i></a>
+        </div>
+
+        <div class="speciality-card bg-white rounded-2xl p-7" data-aos="fade-up" data-aos-delay="240">
+          <div
+            class="icon-box w-14 h-14 rounded-2xl bg-[#E8F4F7] text-medical flex items-center justify-center text-2xl">
+            <i class="fa-solid fa-eye"></i>
+          </div>
+          <h3 class="text-lg font-extrabold text-navy mt-6">Ophthalmology</h3>
+          <p class="text-xs text-medical font-semibold mt-2">Advanced Eye Care</p>
+          <p class="text-slate-500 text-xs leading-6 mt-4">Eye examinations, vision correction and treatment of eye
+            conditions.</p>
+          <a href="#appointment" class="inline-flex items-center gap-2 text-xs font-bold text-navy mt-6">Know More <i
+              class="fa-solid fa-arrow-right text-medical"></i></a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FACILITIES SECTION -->
+  <section id="facilities" class="relative overflow-hidden bg-[#F5F8FA] py-20 md:py-28">
+
+    <!-- Background Decoration -->
+    <div class="absolute -top-32 -right-32 h-80 w-80 rounded-full bg-[#83B947]/[0.07] blur-3xl"></div>
+    <div class="absolute bottom-0 -left-32 h-80 w-80 rounded-full bg-[#2C86A5]/[0.06] blur-3xl"></div>
+
+    <div class="relative z-10 mx-auto max-w-7xl px-5 sm:px-6">
+
+      <!-- SECTION HEADING -->
+      <div class="mx-auto mb-14 max-w-2xl text-center" data-aos="fade-up">
+        <span
+          class="inline-flex items-center gap-2 rounded-full border border-[#83B947]/30 bg-white px-4 py-2 text-[11px] font-bold uppercase tracking-[2px] text-[#648D35] shadow-sm">
+          <span class="h-2 w-2 rounded-full bg-[#83B947]"></span>
+          Why Choose Global Care
+        </span>
+
+        <h2 class="mt-6 text-3xl font-extrabold leading-tight tracking-tight text-[#173B50] sm:text-4xl md:text-5xl">
+          Excellence in Every
+          <span class="text-[#2C86A5]"> Detail.</span>
+        </h2>
+
+        <div class="mx-auto mt-5 h-1 w-16 rounded-full bg-[#83B947]"></div>
+
+        <p class="mt-6 text-sm leading-7 text-slate-500 md:text-base">
+          A healthcare environment designed to support better diagnosis, treatment and recovery through modern
+          facilities and patient-focused care.
+        </p>
+      </div>
+
+
+      <!-- FEATURE IMAGE CARDS -->
+      <div class="grid gap-6 lg:grid-cols-2 lg:gap-7">
+
+        <!-- ROBOTIC SURGERY CARD -->
+        <div
+          class="group relative min-h-[390px] overflow-hidden rounded-[26px] shadow-[0_18px_50px_rgba(23,59,80,0.12)] sm:min-h-[440px]"
+          data-aos="fade-right">
+
+          <img src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=1100&q=90"
+            alt="Modern medical equipment"
+            class="absolute inset-0 h-full w-full object-cover transition-transform duration-1000 ease-out group-hover:scale-105">
+
+          <!-- Dark overlay -->
+          <div class="absolute inset-0 bg-gradient-to-t from-[#071F2F] via-[#0B2638]/75 to-[#0B2638]/10"></div>
+          <div class="absolute inset-0 bg-gradient-to-r from-[#0B2638]/30 to-transparent"></div>
+
+          <!-- Top label -->
+          <div class="absolute left-6 top-6 sm:left-8 sm:top-8">
+            <span
+              class="inline-flex items-center gap-2 rounded-full border border-white/25 bg-[#0B2638]/50 px-4 py-2 text-[10px] font-bold uppercase tracking-[1.8px] text-white backdrop-blur-md">
+              <i class="fa-solid fa-microchip text-[#A9D66E]"></i>
+              Advanced Technology
+            </span>
+          </div>
+
+          <!-- Card content -->
+          <div class="absolute bottom-0 left-0 right-0 p-7 sm:p-9 md:p-10">
+
+            <div class="mb-4 h-1 w-12 rounded-full bg-[#A9D66E] transition-all duration-500 group-hover:w-20"></div>
+
+            <h3
+              class="max-w-lg text-2xl font-extrabold leading-tight text-white drop-shadow-lg sm:text-3xl md:text-4xl">
+              Robotic Surgery
+              <span class="block text-[#B7DF80]">Programme</span>
+            </h3>
+
+            <p class="mt-4 max-w-md text-sm leading-7 text-white/95 drop-shadow-md">
+              Precision-focused surgical technology designed to support advanced treatment approaches.
+            </p>
+
+            <div class="mt-6 flex items-center gap-3 text-xs font-semibold uppercase tracking-[1.5px] text-white/90">
+              <span class="h-px w-8 bg-[#A9D66E]"></span>
+              Advanced Treatment Approach
+            </div>
+          </div>
+        </div>
+
+
+        <!-- DIAGNOSTICS CARD -->
+        <div
+          class="group relative min-h-[390px] overflow-hidden rounded-[26px] shadow-[0_18px_50px_rgba(23,59,80,0.12)] sm:min-h-[440px]"
+          data-aos="fade-left">
+
+          <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1100&q=90"
+            alt="Medical diagnostic laboratory"
+            class="absolute inset-0 h-full w-full object-cover transition-transform duration-1000 ease-out group-hover:scale-105">
+
+          <!-- Dark overlay -->
+          <div class="absolute inset-0 bg-gradient-to-t from-[#071F2F] via-[#0B2638]/75 to-[#0B2638]/10"></div>
+          <div class="absolute inset-0 bg-gradient-to-r from-[#0B2638]/30 to-transparent"></div>
+
+          <!-- Top label -->
+          <div class="absolute left-6 top-6 sm:left-8 sm:top-8">
+            <span
+              class="inline-flex items-center gap-2 rounded-full border border-white/25 bg-[#0B2638]/50 px-4 py-2 text-[10px] font-bold uppercase tracking-[1.8px] text-white backdrop-blur-md">
+              <i class="fa-solid fa-microscope text-[#A9D66E]"></i>
+              Diagnostic Excellence
+            </span>
+          </div>
+
+          <!-- Card content -->
+          <div class="absolute bottom-0 left-0 right-0 p-7 sm:p-9 md:p-10">
+
+            <div class="mb-4 h-1 w-12 rounded-full bg-[#A9D66E] transition-all duration-500 group-hover:w-20"></div>
+
+            <h3
+              class="max-w-lg text-2xl font-extrabold leading-tight text-white drop-shadow-lg sm:text-3xl md:text-4xl">
+              NABL-Accredited
+              <span class="block text-[#B7DF80]">Diagnostics</span>
+            </h3>
+
+            <p class="mt-4 max-w-md text-sm leading-7 text-white/95 drop-shadow-md">
+              Round-the-clock diagnostic support with pathology, radiology and molecular diagnostics.
+            </p>
+
+            <div class="mt-6 flex items-center gap-3 text-xs font-semibold uppercase tracking-[1.5px] text-white/90">
+              <span class="h-px w-8 bg-[#A9D66E]"></span>
+              Diagnostic Support
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+
+      <!-- FACILITY HIGHLIGHTS -->
+      <div class="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-5">
+
+        <!-- CARD 1 -->
+        <div
+          class="group relative overflow-hidden rounded-2xl border border-[#E5EDF1] bg-white p-6 shadow-[0_8px_30px_rgba(23,59,80,0.04)] transition-all duration-500 hover:-translate-y-2 hover:border-[#83B947]/50 hover:shadow-[0_18px_35px_rgba(23,59,80,0.10)]"
+          data-aos="fade-up">
+
+          <div
+            class="absolute -right-8 -top-8 h-24 w-24 rounded-full bg-[#2C86A5]/[0.06] transition-transform duration-500 group-hover:scale-150">
+          </div>
+
+          <div
+            class="relative flex h-12 w-12 items-center justify-center rounded-xl bg-[#EAF3F7] text-[#2C86A5] transition-all duration-500 group-hover:bg-[#2C86A5] group-hover:text-white">
+            <i class="fa-solid fa-user-doctor text-xl"></i>
+          </div>
+
+          <h3 class="relative mt-5 text-base font-extrabold text-[#173B50]">
+            Expert Medical Team
+          </h3>
+
+          <p class="relative mt-2 text-xs leading-6 text-slate-500">
+            Multidisciplinary medical professionals focused on patient care.
+          </p>
+
+          <div
+            class="relative mt-5 h-[2px] w-9 rounded-full bg-[#83B947] transition-all duration-500 group-hover:w-full">
+          </div>
+        </div>
+
+
+        <!-- CARD 2 -->
+        <div
+          class="group relative overflow-hidden rounded-2xl border border-[#E5EDF1] bg-white p-6 shadow-[0_8px_30px_rgba(23,59,80,0.04)] transition-all duration-500 hover:-translate-y-2 hover:border-[#83B947]/50 hover:shadow-[0_18px_35px_rgba(23,59,80,0.10)]"
+          data-aos="fade-up" data-aos-delay="80">
+
+          <div
+            class="absolute -right-8 -top-8 h-24 w-24 rounded-full bg-[#83B947]/[0.08] transition-transform duration-500 group-hover:scale-150">
+          </div>
+
+          <div
+            class="relative flex h-12 w-12 items-center justify-center rounded-xl bg-[#EEF5E6] text-[#6E9C39] transition-all duration-500 group-hover:bg-[#83B947] group-hover:text-white">
+            <i class="fa-solid fa-hospital text-xl"></i>
+          </div>
+
+          <h3 class="relative mt-5 text-base font-extrabold text-[#173B50]">
+            Modern Infrastructure
+          </h3>
+
+          <p class="relative mt-2 text-xs leading-6 text-slate-500">
+            Patient-focused healthcare spaces designed for comfort and care.
+          </p>
+
+          <div
+            class="relative mt-5 h-[2px] w-9 rounded-full bg-[#83B947] transition-all duration-500 group-hover:w-full">
+          </div>
+        </div>
+
+
+        <!-- CARD 3 -->
+        <div
+          class="group relative overflow-hidden rounded-2xl border border-[#E5EDF1] bg-white p-6 shadow-[0_8px_30px_rgba(23,59,80,0.04)] transition-all duration-500 hover:-translate-y-2 hover:border-[#83B947]/50 hover:shadow-[0_18px_35px_rgba(23,59,80,0.10)]"
+          data-aos="fade-up" data-aos-delay="160">
+
+          <div
+            class="absolute -right-8 -top-8 h-24 w-24 rounded-full bg-[#2C86A5]/[0.06] transition-transform duration-500 group-hover:scale-150">
+          </div>
+
+          <div
+            class="relative flex h-12 w-12 items-center justify-center rounded-xl bg-[#EAF3F7] text-[#2C86A5] transition-all duration-500 group-hover:bg-[#2C86A5] group-hover:text-white">
+            <i class="fa-solid fa-flask text-xl"></i>
+          </div>
+
+          <h3 class="relative mt-5 text-base font-extrabold text-[#173B50]">
+            Advanced Diagnostics
+          </h3>
+
+          <p class="relative mt-2 text-xs leading-6 text-slate-500">
+            Modern diagnostic facilities supporting clinical assessment.
+          </p>
+
+          <div
+            class="relative mt-5 h-[2px] w-9 rounded-full bg-[#83B947] transition-all duration-500 group-hover:w-full">
+          </div>
+        </div>
+
+
+        <!-- CARD 4 -->
+        <div
+          class="group relative overflow-hidden rounded-2xl border border-[#E5EDF1] bg-white p-6 shadow-[0_8px_30px_rgba(23,59,80,0.04)] transition-all duration-500 hover:-translate-y-2 hover:border-[#83B947]/50 hover:shadow-[0_18px_35px_rgba(23,59,80,0.10)]"
+          data-aos="fade-up" data-aos-delay="240">
+
+          <div
+            class="absolute -right-8 -top-8 h-24 w-24 rounded-full bg-[#83B947]/[0.08] transition-transform duration-500 group-hover:scale-150">
+          </div>
+
+          <div
+            class="relative flex h-12 w-12 items-center justify-center rounded-xl bg-[#EEF5E6] text-[#6E9C39] transition-all duration-500 group-hover:bg-[#83B947] group-hover:text-white">
+            <i class="fa-solid fa-clock text-xl"></i>
+          </div>
+
+          <h3 class="relative mt-5 text-base font-extrabold text-[#173B50]">
+            24/7 Support
+          </h3>
+
+          <p class="relative mt-2 text-xs leading-6 text-slate-500">
+            Emergency assistance and support when it matters most.
+          </p>
+
+          <div
+            class="relative mt-5 h-[2px] w-9 rounded-full bg-[#83B947] transition-all duration-500 group-hover:w-full">
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- HEALTH PACKAGES -->
+  <section id="packages" class="relative overflow-hidden bg-[#F3F7F8] py-20 md:py-28">
+
+    <!-- Background Details -->
+    <div class="absolute -right-32 top-20 h-80 w-80 rounded-full bg-[#2C86A5]/[0.06] blur-3xl"></div>
+    <div class="absolute -bottom-20 -left-32 h-80 w-80 rounded-full bg-[#83B947]/[0.07] blur-3xl"></div>
+
+    <div class="relative z-10 mx-auto max-w-7xl px-5 sm:px-6">
+
+      <!-- SECTION HEADER -->
+      <div class="mb-14 grid gap-8 md:grid-cols-[1fr_auto] md:items-end">
+
+        <div data-aos="fade-up">
+          <span
+            class="inline-flex items-center gap-2 rounded-full border border-[#83B947]/30 bg-white px-4 py-2 text-[10px] font-bold uppercase tracking-[2px] text-[#648D35] shadow-sm">
+            <span class="h-2 w-2 rounded-full bg-[#83B947]"></span>
+            Preventive Healthcare
+          </span>
+
+          <h2 class="mt-6 text-3xl font-extrabold leading-tight tracking-tight text-[#173B50] sm:text-4xl md:text-5xl">
+            Health Checkup
+            <span class="text-[#2C86A5]">Packages</span>
+          </h2>
+
+          <div class="mt-5 h-1 w-16 rounded-full bg-[#83B947]"></div>
+
+          <p class="mt-5 max-w-xl text-sm leading-7 text-slate-500 md:text-base">
+            Take a proactive step towards a healthier life with comprehensive health assessments.
+          </p>
+        </div>
+
+        <a href="#appointment"
+          class="group inline-flex w-fit items-center gap-4 rounded-full border border-[#173B50]/15 bg-white px-6 py-4 text-xs font-bold text-[#173B50] shadow-sm transition-all duration-300 hover:border-[#2C86A5] hover:bg-[#173B50] hover:text-white"
+          data-aos="fade-left">
+          Enquire About Packages
+          <span
+            class="flex h-8 w-8 items-center justify-center rounded-full bg-[#EAF3F7] text-[#2C86A5] transition-all group-hover:bg-white/15 group-hover:text-white">
+            <i class="fa-solid fa-arrow-right transition-transform group-hover:translate-x-1"></i>
+          </span>
+        </a>
+
+      </div>
+
+
+      <!-- PACKAGE CARDS -->
+      <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4 lg:items-stretch">
+
+
+        <!-- HEALTHY HEART -->
+        <div
+          class="group relative flex flex-col overflow-hidden rounded-[22px] border border-[#E4EBEF] bg-white p-6 shadow-[0_8px_30px_rgba(23,59,80,0.04)] transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_45px_rgba(23,59,80,0.12)]"
+          data-aos="fade-up">
+
+          <div
+            class="absolute right-0 top-0 h-28 w-28 rounded-bl-[100px] bg-[#FCEDEE] transition-all duration-500 group-hover:h-36 group-hover:w-36">
+          </div>
+
+          <div class="relative flex items-center justify-between">
+            <div
+              class="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#FCEDEE] text-[#D45C68] transition-transform duration-500 group-hover:rotate-[-6deg]">
+              <i class="fa-solid fa-heart-pulse text-2xl"></i>
+            </div>
+            <span class="text-[10px] font-bold uppercase tracking-[1.5px] text-slate-400">01</span>
+          </div>
+
+          <div class="relative mt-8">
+            <span class="text-[10px] font-bold uppercase tracking-[1.8px] text-[#D45C68]">Cardiovascular Care</span>
+            <h3 class="mt-2 text-xl font-extrabold text-[#173B50]">Healthy Heart</h3>
+            <p class="mt-3 min-h-[48px] text-xs leading-6 text-slate-500">
+              A focused assessment of cardiovascular health.
+            </p>
+          </div>
+
+          <div class="my-6 h-px bg-slate-100"></div>
+
+          <p class="mb-4 text-[10px] font-bold uppercase tracking-[1.5px] text-[#173B50]">Package Includes</p>
+
+          <ul class="flex-1 space-y-4 text-xs text-slate-600">
+            <li class="flex items-center gap-3">
+              <i class="fa-solid fa-check text-[#83B947]"></i> ECG
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fa-solid fa-check text-[#83B947]"></i> Echo
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fa-solid fa-check text-[#83B947]"></i> Lipid Profile
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fa-solid fa-check text-[#83B947]"></i> Consultation
+            </li>
+          </ul>
+
+          <a href="#appointment"
+            class="mt-8 flex items-center justify-between rounded-xl border border-[#173B50]/15 px-5 py-3.5 text-xs font-bold text-[#173B50] transition-all duration-300 hover:border-[#173B50] hover:bg-[#173B50] hover:text-white">
+            Enquire Now
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+
+        <!-- EXECUTIVE PLUS -->
+        <div
+          class="group relative flex flex-col overflow-hidden rounded-[22px] border border-[#DCE9EE] bg-white p-6 shadow-[0_8px_30px_rgba(23,59,80,0.04)] transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_45px_rgba(23,59,80,0.12)]"
+          data-aos="fade-up" data-aos-delay="80">
+
+          <div
+            class="absolute right-0 top-0 h-28 w-28 rounded-bl-[100px] bg-[#E8F4F7] transition-all duration-500 group-hover:h-36 group-hover:w-36">
+          </div>
+
+          <div class="relative flex items-center justify-between">
+            <div
+              class="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#E8F4F7] text-[#2C86A5] transition-transform duration-500 group-hover:rotate-[-6deg]">
+              <i class="fa-solid fa-briefcase-medical text-2xl"></i>
+            </div>
+            <span class="text-[10px] font-bold uppercase tracking-[1.5px] text-slate-400">02</span>
+          </div>
+
+          <div class="relative mt-8">
+            <span class="text-[10px] font-bold uppercase tracking-[1.8px] text-[#2C86A5]">Professional Wellness</span>
+            <h3 class="mt-2 text-xl font-extrabold text-[#173B50]">Executive Plus</h3>
+            <p class="mt-3 min-h-[48px] text-xs leading-6 text-slate-500">
+              A comprehensive wellness assessment for busy professionals.
+            </p>
+          </div>
+
+          <div class="my-6 h-px bg-slate-100"></div>
+
+          <p class="mb-4 text-[10px] font-bold uppercase tracking-[1.5px] text-[#173B50]">Package Includes</p>
+
+          <ul class="flex-1 space-y-4 text-xs text-slate-600">
+            <li class="flex items-center gap-3">
+              <i class="fa-solid fa-check text-[#83B947]"></i> Full Body Checkup
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fa-solid fa-check text-[#83B947]"></i> Stress Test
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fa-solid fa-check text-[#83B947]"></i> Expert Review
+            </li>
+          </ul>
+
+          <a href="#appointment"
+            class="mt-8 flex items-center justify-between rounded-xl border border-[#173B50]/15 px-5 py-3.5 text-xs font-bold text-[#173B50] transition-all duration-300 hover:border-[#173B50] hover:bg-[#173B50] hover:text-white">
+            Enquire Now
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+
+        <!-- WELLNESS SILVER -->
+        <div
+          class="group relative flex flex-col overflow-hidden rounded-[22px] border border-[#E4EBEF] bg-white p-6 shadow-[0_8px_30px_rgba(23,59,80,0.04)] transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_45px_rgba(23,59,80,0.12)]"
+          data-aos="fade-up" data-aos-delay="160">
+
+          <div
+            class="absolute right-0 top-0 h-28 w-28 rounded-bl-[100px] bg-[#EEF5E6] transition-all duration-500 group-hover:h-36 group-hover:w-36">
+          </div>
+
+          <div class="relative flex items-center justify-between">
+            <div
+              class="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#EEF5E6] text-[#6E9C39] transition-transform duration-500 group-hover:rotate-[-6deg]">
+              <i class="fa-solid fa-leaf text-2xl"></i>
+            </div>
+            <span class="text-[10px] font-bold uppercase tracking-[1.5px] text-slate-400">03</span>
+          </div>
+
+          <div class="relative mt-8">
+            <span class="text-[10px] font-bold uppercase tracking-[1.8px] text-[#6E9C39]">Everyday Wellness</span>
+            <h3 class="mt-2 text-xl font-extrabold text-[#173B50]">Wellness Silver</h3>
+            <p class="mt-3 min-h-[48px] text-xs leading-6 text-slate-500">
+              Essential health screening for everyday wellness.
+            </p>
+          </div>
+
+          <div class="my-6 h-px bg-slate-100"></div>
+
+          <p class="mb-4 text-[10px] font-bold uppercase tracking-[1.5px] text-[#173B50]">Package Includes</p>
+
+          <ul class="flex-1 space-y-4 text-xs text-slate-600">
+            <li class="flex items-center gap-3">
+              <i class="fa-solid fa-check text-[#83B947]"></i> Diabetes Profile
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fa-solid fa-check text-[#83B947]"></i> Kidney Profile
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fa-solid fa-check text-[#83B947]"></i> Liver Profile
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fa-solid fa-check text-[#83B947]"></i> Vitamin Tests
+            </li>
+          </ul>
+
+          <a href="#appointment"
+            class="mt-8 flex items-center justify-between rounded-xl border border-[#173B50]/15 px-5 py-3.5 text-xs font-bold text-[#173B50] transition-all duration-300 hover:border-[#173B50] hover:bg-[#173B50] hover:text-white">
+            Enquire Now
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+
+        <!-- COMPREHENSIVE GOLD -->
+        <div
+          class="group relative flex flex-col overflow-hidden rounded-[22px] border border-[#E4EBEF] bg-white p-6 shadow-[0_8px_30px_rgba(23,59,80,0.04)] transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_45px_rgba(23,59,80,0.12)]"
+          data-aos="fade-up" data-aos-delay="240">
+
+          <!-- Decorative Background -->
+          <div
+            class="absolute right-0 top-0 h-28 w-28 rounded-bl-[100px] bg-[#F8F2E5] transition-all duration-500 group-hover:h-36 group-hover:w-36">
+          </div>
+
+          <div class="relative flex items-center justify-between">
+            <div
+              class="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#F8F2E5] text-[#B18B43] transition-transform duration-500 group-hover:rotate-[-6deg]">
+              <i class="fa-solid fa-shield-heart text-2xl"></i>
+            </div>
+            <span class="text-[10px] font-bold uppercase tracking-[1.5px] text-slate-400">04</span>
+          </div>
+
+          <div class="relative mt-8">
+            <span class="text-[10px] font-bold uppercase tracking-[1.8px] text-[#B18B43]">Comprehensive Wellness</span>
+            <h3 class="mt-2 text-xl font-extrabold text-[#173B50]">Comprehensive Gold</h3>
+            <p class="mt-3 min-h-[48px] text-xs leading-6 text-slate-500">
+              An extensive preventive health evaluation.
+            </p>
+          </div>
+
+          <div class="my-6 h-px bg-slate-100"></div>
+
+          <p class="mb-4 text-[10px] font-bold uppercase tracking-[1.5px] text-[#173B50]">Package Includes</p>
+
+          <ul class="relative flex-1 space-y-4 text-xs text-slate-600">
+            <li class="flex items-center gap-3">
+              <i class="fa-solid fa-check text-[#83B947]"></i> Advanced Imaging
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fa-solid fa-check text-[#83B947]"></i> Cancer Markers
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fa-solid fa-check text-[#83B947]"></i> Full Consultation
+            </li>
+          </ul>
+
+          <a href="#appointment"
+            class="relative mt-8 flex items-center justify-between rounded-xl border border-[#173B50]/15 px-5 py-3.5 text-xs font-bold text-[#173B50] transition-all duration-300 hover:border-[#173B50] hover:bg-[#173B50] hover:text-white">
+            Enquire Now
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+      </div>
+
+
+      <!-- FOOTNOTE -->
+      <div
+        class="mt-8 flex flex-col gap-3 border-t border-[#173B50]/10 pt-5 sm:flex-row sm:items-center sm:justify-between">
+        <p class="flex items-start gap-2 text-[11px] leading-6 text-slate-400">
+          <i class="fa-solid fa-circle-info mt-1 text-[#2C86A5]"></i>
+          Package inclusions and availability should be confirmed with the hospital before booking.
+        </p>
+
+        <a href="#appointment" class="shrink-0 text-xs font-bold text-[#2C86A5] transition hover:text-[#173B50]">
+          Speak to our team <i class="fa-solid fa-arrow-right ml-1"></i>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="py-20 md:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center max-w-2xl mx-auto mb-12" data-aos="fade-up">
+        <span class="section-label">Inside Our Hospital</span>
+        <div class="green-line mx-auto mt-4 mb-5"></div>
+        <h2 class="text-3xl md:text-5xl text-navy font-extrabold">Our Healing <span
+            class="text-medical">Environment</span></h2>
+        <p class="text-slate-500 text-sm leading-7 mt-4">Explore the spaces and facilities designed around patient
+          comfort and care.</p>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div class="col-span-2 row-span-2 h-[280px] md:h-[480px] rounded-2xl overflow-hidden image-zoom"
+          data-aos="fade-up">
+          <img src="https://ik.imagekit.io/iuiy6mihw/global%20care/global_gallery1.jpeg"
+            class="w-full h-full object-cover" alt="Hospital reception">
+        </div>
+        <div class="h-[130px] md:h-[230px] rounded-2xl overflow-hidden image-zoom" data-aos="fade-up"
+          data-aos-delay="80">
+          <img src="https://ik.imagekit.io/iuiy6mihw/global%20care/global_gallery4.jpeg"
+            class="w-full h-full object-cover" alt="Hospital corridor">
+        </div>
+        <div class="h-[130px] md:h-[230px] rounded-2xl overflow-hidden image-zoom" data-aos="fade-up"
+          data-aos-delay="160">
+          <img src="https://ik.imagekit.io/iuiy6mihw/global%20care/global_gallery2.jpeg"
+            class="w-full h-full object-cover" alt="Medical laboratory">
+        </div>
+        <div class="h-[130px] md:h-[230px] rounded-2xl overflow-hidden image-zoom" data-aos="fade-up"
+          data-aos-delay="240">
+          <img src="https://ik.imagekit.io/iuiy6mihw/global%20care/global_gallery3.jpeg"
+            class="w-full h-full object-cover" alt="Hospital patient care">
+        </div>
+        <div class="h-[130px] md:h-[230px] rounded-2xl overflow-hidden image-zoom" data-aos="fade-up"
+          data-aos-delay="320">
+          <img src="https://ik.imagekit.io/iuiy6mihw/global%20care/globalcare_reception.jpeg"
+            class="w-full h-full object-cover" alt="Medical equipment">
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- PREMIUM SPOTLIGHT TESTIMONIALS (HIGH CONTRAST & RELIABLE) -->
+<section id="testimonials" class="relative overflow-hidden bg-[#102F42] py-20 md:py-28">
+
+  <!-- Subtle Background Accents -->
+  <div class="pointer-events-none absolute -right-32 -top-32 h-96 w-96 rounded-full bg-[#2C86A5]/20 blur-3xl"></div>
+  <div class="pointer-events-none absolute -bottom-32 -left-32 h-96 w-96 rounded-full bg-[#A9D66E]/10 blur-3xl"></div>
+
+  <div class="relative z-10 mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
+
+    <div class="grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
+
+      <!-- LEFT COLUMN: HEADER, TRUST BADGE & CONTROLS -->
+      <div class="lg:col-span-5" data-aos="fade-up">
+
+        <span class="inline-flex items-center gap-2 rounded-full border border-[#A9D66E]/40 bg-[#A9D66E]/10 px-4 py-2 text-[11px] font-bold uppercase tracking-widest text-[#A9D66E]">
+          <span class="h-2 w-2 rounded-full bg-[#A9D66E]"></span>
+          Patient Stories
+        </span>
+
+        <h2 class="mt-6 text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-4xl lg:text-[2.75rem]">
+          Care That Makes a Difference.
+          <span class="mt-1 block text-[#A9D66E]">Trust That Lasts.</span>
+        </h2>
+
+        <p class="mt-5 max-w-md text-base leading-relaxed text-slate-300">
+          Every experience reflects our commitment to compassionate care,
+          medical attention, and the well-being of our patients.
+        </p>
+
+        <!-- High-Contrast Rating Summary -->
+        <div class="mt-8 inline-flex items-center gap-4 rounded-2xl border border-white/15 bg-[#173E56] px-5 py-3.5">
+          <div>
+            <div class="text-2xl font-black leading-none text-white">4.9<span class="text-sm font-semibold text-slate-300">/5</span></div>
+            <div class="mt-1 text-[10px] font-bold uppercase tracking-wider text-slate-300">Avg. Rating</div>
+          </div>
+          <div class="h-9 w-px bg-white/20"></div>
+          <div>
+            <div class="flex gap-1 text-sm text-[#FBBF24]" aria-label="4.9 out of 5 stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half-stroke"></i>
+            </div>
+            <div class="mt-1 text-xs font-medium text-white">7 Verified Stories</div>
+          </div>
+        </div>
+
+        <!-- SLIDER NAVIGATION & COUNTER -->
+        <div class="mt-10 flex items-center gap-5">
+          <div class="flex items-center gap-3">
+            <button type="button"
+              class="spotlight-prev flex h-12 w-12 items-center justify-center rounded-full border border-white/30 bg-[#173E56] text-white transition hover:border-[#A9D66E] hover:bg-[#A9D66E] hover:text-[#102F42]"
+              aria-label="Previous testimonial">
+              <i class="fa-solid fa-arrow-left text-sm"></i>
+            </button>
+            <button type="button"
+              class="spotlight-next flex h-12 w-12 items-center justify-center rounded-full border border-white/30 bg-[#173E56] text-white transition hover:border-[#A9D66E] hover:bg-[#A9D66E] hover:text-[#102F42]"
+              aria-label="Next testimonial">
+              <i class="fa-solid fa-arrow-right text-sm"></i>
+            </button>
+          </div>
+
+          <div class="flex items-center gap-2 text-sm font-extrabold tracking-widest">
+            <span id="spotlight-current" class="text-[#A9D66E]">01</span>
+            <span class="text-white/40">/</span>
+            <span id="spotlight-total" class="text-white/70">07</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- RIGHT COLUMN: CRISP WHITE SPOTLIGHT CARD -->
+      <div class="lg:col-span-7" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="swiper spotlightReviewSwiper w-full">
+          <div class="swiper-wrapper">
+
+            <!-- REVIEW 1 -->
+            <div class="swiper-slide">
+              <article class="relative rounded-3xl bg-white p-8 shadow-2xl sm:p-10 md:p-12">
+                <i class="fa-solid fa-quote-right pointer-events-none absolute right-8 top-6 text-5xl text-[#2C86A5]/15"></i>
+
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                  <div class="flex gap-1 text-base text-[#D9A441]" aria-label="5 out of 5 stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                  </div>
+                  <span class="rounded-full bg-[#EAF2E4] px-3.5 py-1 text-[10px] font-extrabold uppercase tracking-wider text-[#4B7523]">
+                    Patient Experience
+                  </span>
+                </div>
+
+                <p class="mt-7 min-h-[110px] text-lg font-medium leading-relaxed text-[#1E3A4C] sm:text-xl">
+                  “Top-quality medical facilities with a patient-first approach.
+                  One of the best healthcare experiences I’ve had.”
+                </p>
+
+                <div class="mt-8 flex items-center gap-4 border-t border-slate-100 pt-6">
+                  <div class="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-[#EAF3F7] text-base font-extrabold text-[#2C86A5]">
+                    RK
+                  </div>
+                  <div>
+                    <h4 class="text-base font-extrabold text-[#102F42]">Rajesh Kumar</h4>
+                    <p class="text-xs font-medium text-slate-500">Verified Patient Review</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- REVIEW 2 -->
+            <div class="swiper-slide">
+              <article class="relative rounded-3xl bg-white p-8 shadow-2xl sm:p-10 md:p-12">
+                <i class="fa-solid fa-quote-right pointer-events-none absolute right-8 top-6 text-5xl text-[#2C86A5]/15"></i>
+
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                  <div class="flex gap-1 text-base text-[#D9A441]" aria-label="5 out of 5 stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                  </div>
+                  <span class="rounded-full bg-[#EAF3F7] px-3.5 py-1 text-[10px] font-extrabold uppercase tracking-wider text-[#2C86A5]">
+                    Patient Experience
+                  </span>
+                </div>
+
+                <p class="mt-7 min-h-[110px] text-lg font-medium leading-relaxed text-[#1E3A4C] sm:text-xl">
+                  “I had a great experience at this hospital. The doctors were
+                  knowledgeable, and the staff was very caring throughout my treatment.”
+                </p>
+
+                <div class="mt-8 flex items-center gap-4 border-t border-slate-100 pt-6">
+                  <div class="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-[#F0EDF6] text-base font-extrabold text-[#75639A]">
+                    SK
+                  </div>
+                  <div>
+                    <h4 class="text-base font-extrabold text-[#102F42]">Simran Kaur</h4>
+                    <p class="text-xs font-medium text-slate-500">Verified Patient Review</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- REVIEW 3 -->
+            <div class="swiper-slide">
+              <article class="relative rounded-3xl bg-white p-8 shadow-2xl sm:p-10 md:p-12">
+                <i class="fa-solid fa-quote-right pointer-events-none absolute right-8 top-6 text-5xl text-[#2C86A5]/15"></i>
+
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                  <div class="flex gap-1 text-base text-[#D9A441]" aria-label="4 out of 5 stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star text-slate-300"></i>
+                  </div>
+                  <span class="rounded-full bg-[#EAF2E4] px-3.5 py-1 text-[10px] font-extrabold uppercase tracking-wider text-[#4B7523]">
+                    Patient Experience
+                  </span>
+                </div>
+
+                <p class="mt-7 min-h-[110px] text-lg font-medium leading-relaxed text-[#1E3A4C] sm:text-xl">
+                  “The hospital is well-equipped with modern technology.
+                  The service was quick, and the staff ensured I was comfortable at every step.”
+                </p>
+
+                <div class="mt-8 flex items-center gap-4 border-t border-slate-100 pt-6">
+                  <div class="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-[#F8F2E5] text-base font-extrabold text-[#B18B43]">
+                    AS
+                  </div>
+                  <div>
+                    <h4 class="text-base font-extrabold text-[#102F42]">Aman Singh</h4>
+                    <p class="text-xs font-medium text-slate-500">Verified Patient Review</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- REVIEW 4 -->
+            <div class="swiper-slide">
+              <article class="relative rounded-3xl bg-white p-8 shadow-2xl sm:p-10 md:p-12">
+                <i class="fa-solid fa-quote-right pointer-events-none absolute right-8 top-6 text-5xl text-[#2C86A5]/15"></i>
+
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                  <div class="flex gap-1 text-base text-[#D9A441]" aria-label="5 out of 5 stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                  </div>
+                  <span class="rounded-full bg-[#EAF3F7] px-3.5 py-1 text-[10px] font-extrabold uppercase tracking-wider text-[#2C86A5]">
+                    Patient Experience
+                  </span>
+                </div>
+
+                <p class="mt-7 min-h-[110px] text-lg font-medium leading-relaxed text-[#1E3A4C] sm:text-xl">
+                  “From emergency care to recovery, everything was handled
+                  professionally. I truly appreciate the dedication of the medical team.”
+                </p>
+
+                <div class="mt-8 flex items-center gap-4 border-t border-slate-100 pt-6">
+                  <div class="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-[#FCEDEE] text-base font-extrabold text-[#D45C68]">
+                    K
+                  </div>
+                  <div>
+                    <h4 class="text-base font-extrabold text-[#102F42]">Khushboo</h4>
+                    <p class="text-xs font-medium text-slate-500">Verified Patient Review</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- REVIEW 5 -->
+            <div class="swiper-slide">
+              <article class="relative rounded-3xl bg-white p-8 shadow-2xl sm:p-10 md:p-12">
+                <i class="fa-solid fa-quote-right pointer-events-none absolute right-8 top-6 text-5xl text-[#2C86A5]/15"></i>
+
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                  <div class="flex gap-1 text-base text-[#D9A441]" aria-label="5 out of 5 stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                  </div>
+                  <span class="rounded-full bg-[#EAF2E4] px-3.5 py-1 text-[10px] font-extrabold uppercase tracking-wider text-[#4B7523]">
+                    Patient Experience
+                  </span>
+                </div>
+
+                <p class="mt-7 min-h-[110px] text-lg font-medium leading-relaxed text-[#1E3A4C] sm:text-xl">
+                  “Clean rooms, polite staff, and excellent treatment.
+                  I felt safe and well cared for during my stay.”
+                </p>
+
+                <div class="mt-8 flex items-center gap-4 border-t border-slate-100 pt-6">
+                  <div class="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-[#EAF3F7] text-base font-extrabold text-[#2C86A5]">
+                    SS
+                  </div>
+                  <div>
+                    <h4 class="text-base font-extrabold text-[#102F42]">Sukhwinder Singh</h4>
+                    <p class="text-xs font-medium text-slate-500">Verified Patient Review</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- REVIEW 6 -->
+            <div class="swiper-slide">
+              <article class="relative rounded-3xl bg-white p-8 shadow-2xl sm:p-10 md:p-12">
+                <i class="fa-solid fa-quote-right pointer-events-none absolute right-8 top-6 text-5xl text-[#2C86A5]/15"></i>
+
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                  <div class="flex gap-1 text-base text-[#D9A441]" aria-label="5 out of 5 stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                  </div>
+                  <span class="rounded-full bg-[#F8F2E5] px-3.5 py-1 text-[10px] font-extrabold uppercase tracking-wider text-[#A98032]">
+                    Patient Experience
+                  </span>
+                </div>
+
+                <p class="mt-7 min-h-[110px] text-lg font-medium leading-relaxed text-[#1E3A4C] sm:text-xl">
+                  “Outstanding healthcare services with a perfect blend of
+                  advanced technology and compassionate care. Highly trusted hospital.”
+                </p>
+
+                <div class="mt-8 flex items-center gap-4 border-t border-slate-100 pt-6">
+                  <div class="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-[#F0EDF6] text-base font-extrabold text-[#75639A]">
+                    NK
+                  </div>
+                  <div>
+                    <h4 class="text-base font-extrabold text-[#102F42]">Neha Kapoor</h4>
+                    <p class="text-xs font-medium text-slate-500">Verified Patient Review</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- REVIEW 7 -->
+            <div class="swiper-slide">
+              <article class="relative rounded-3xl bg-white p-8 shadow-2xl sm:p-10 md:p-12">
+                <i class="fa-solid fa-quote-right pointer-events-none absolute right-8 top-6 text-5xl text-[#2C86A5]/15"></i>
+
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                  <div class="flex gap-1 text-base text-[#D9A441]" aria-label="5 out of 5 stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                  </div>
+                  <span class="rounded-full bg-[#EAF3F7] px-3.5 py-1 text-[10px] font-extrabold uppercase tracking-wider text-[#2C86A5]">
+                    Patient Experience
+                  </span>
+                </div>
+
+                <p class="mt-7 min-h-[110px] text-lg font-medium leading-relaxed text-[#1E3A4C] sm:text-xl">
+                  “The entire team—from doctors to nurses—was extremely
+                  professional and attentive. A truly reassuring experience
+                  for patients and families.”
+                </p>
+
+                <div class="mt-8 flex items-center gap-4 border-t border-slate-100 pt-6">
+                  <div class="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-[#EAF2E4] text-base font-extrabold text-[#6E9C39]">
+                    BS
+                  </div>
+                  <div>
+                    <h4 class="text-base font-extrabold text-[#102F42]">Bhavna Sharma</h4>
+                    <p class="text-xs font-medium text-slate-500">Verified Patient Review</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- PATIENT QUICK-JUMP BAR -->
+        <div class="mt-6 flex flex-wrap items-center gap-2" id="spotlight-avatars">
+          <button type="button" data-slide="0" class="avatar-dot rounded-full bg-[#A9D66E] px-3.5 py-1.5 text-xs font-extrabold text-[#102F42] transition">RK</button>
+          <button type="button" data-slide="1" class="avatar-dot rounded-full border border-white/25 bg-[#173E56] px-3.5 py-1.5 text-xs font-bold text-white/80 transition hover:text-white">SK</button>
+          <button type="button" data-slide="2" class="avatar-dot rounded-full border border-white/25 bg-[#173E56] px-3.5 py-1.5 text-xs font-bold text-white/80 transition hover:text-white">AS</button>
+          <button type="button" data-slide="3" class="avatar-dot rounded-full border border-white/25 bg-[#173E56] px-3.5 py-1.5 text-xs font-bold text-white/80 transition hover:text-white">K</button>
+          <button type="button" data-slide="4" class="avatar-dot rounded-full border border-white/25 bg-[#173E56] px-3.5 py-1.5 text-xs font-bold text-white/80 transition hover:text-white">SS</button>
+          <button type="button" data-slide="5" class="avatar-dot rounded-full border border-white/25 bg-[#173E56] px-3.5 py-1.5 text-xs font-bold text-white/80 transition hover:text-white">NK</button>
+          <button type="button" data-slide="6" class="avatar-dot rounded-full border border-white/25 bg-[#173E56] px-3.5 py-1.5 text-xs font-bold text-white/80 transition hover:text-white">BS</button>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SWIPER INITIALIZATION -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const currentEl = document.getElementById("spotlight-current");
+  const totalEl = document.getElementById("spotlight-total");
+  const avatarDots = document.querySelectorAll("#spotlight-avatars .avatar-dot");
+
+  const spotlightSwiper = new Swiper(".spotlightReviewSwiper", {
+    slidesPerView: 1,
+    effect: "fade",
+    fadeEffect: {
+      crossFade: true
+    },
+    loop: true,
+    speed: 550,
+    grabCursor: true,
+    autoplay: {
+      delay: 4500,
+      disableOnInteraction: false,
+      pauseOnMouseEnter: true
+    },
+    navigation: {
+      nextEl: ".spotlight-next",
+      prevEl: ".spotlight-prev"
+    },
+    on: {
+      init: function () {
+        if (totalEl) totalEl.textContent = String(avatarDots.length).padStart(2, "0");
+        updateUI(this.realIndex);
+      },
+      slideChange: function () {
+        updateUI(this.realIndex);
+      }
+    }
+  });
+
+  function updateUI(index) {
+    if (currentEl) {
+      currentEl.textContent = String(index + 1).padStart(2, "0");
+    }
+    avatarDots.forEach((dot, i) => {
+      if (i === index) {
+        dot.className = "avatar-dot rounded-full bg-[#A9D66E] px-3.5 py-1.5 text-xs font-extrabold text-[#102F42] transition";
+      } else {
+        dot.className = "avatar-dot rounded-full border border-white/25 bg-[#173E56] px-3.5 py-1.5 text-xs font-bold text-white/80 transition hover:text-white";
+      }
+    });
+  }
+
+  avatarDots.forEach((dot) => {
+    dot.addEventListener("click", () => {
+      const targetIndex = parseInt(dot.getAttribute("data-slide"), 10);
+      spotlightSwiper.slideToLoop(targetIndex);
+    });
+  });
+});
+</script>
+
+  <!-- APPOINTMENT -->
+  <section id="appointment" class="py-20 md:py-28 bg-mist">
+    <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+
+      <div data-aos="fade-right">
+        <span class="section-label">Let's Take Care of You</span>
+        <div class="green-line mt-4 mb-5"></div>
+        <h2 class="text-3xl md:text-5xl font-extrabold text-navy leading-tight">
+          Your Health Deserves <span class="text-medical">Expert Attention.</span>
+        </h2>
+        <p class="text-slate-500 text-sm leading-8 mt-6">Connect with Global Care Hospital to schedule an appointment
+          with our medical team. We are here to help you take the next step towards better health.</p>
+
+        <div class="mt-9 space-y-5">
+          <div class="flex gap-4 items-center">
+            <div class="w-12 h-12 rounded-xl bg-white text-medical flex items-center justify-center text-lg shadow-sm">
+              <i class="fa-solid fa-phone"></i></div>
+            <div>
+              <p class="text-xs text-slate-400">Call for appointments</p>
+              <a href="tel:+919156005885" class="text-navy font-bold text-base">+91 91560 05885</a>
+            </div>
+          </div>
+          <div class="flex gap-4 items-center">
+            <div class="w-12 h-12 rounded-xl bg-white text-green flex items-center justify-center text-lg shadow-sm"><i
+                class="fa-regular fa-envelope"></i></div>
+            <div>
+              <p class="text-xs text-slate-400">Email us</p>
+              <a href="mailto:care@globalcarehospital.co.in"
+                class="text-navy font-bold text-sm">care@globalcarehospital.co.in</a>
+            </div>
+          </div>
+          <div class="flex gap-4 items-center">
+            <div class="w-12 h-12 rounded-xl bg-white text-medical flex items-center justify-center text-lg shadow-sm">
+              <i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <p class="text-xs text-slate-400">Visit our hospital</p>
+              <p class="text-navy font-bold text-sm leading-6">Rustomjee Global City, Virar West, Maharashtra 401303</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white p-7 md:p-10 rounded-[25px] shadow-[0_15px_60px_rgba(23,59,80,.08)]" data-aos="fade-left">
+        <div class="mb-7">
+          <h3 class="text-2xl text-navy font-extrabold">Book An Appointment</h3>
+          <p class="text-slate-400 text-xs mt-2">Fill in your details and our team will get in touch.</p>
+        </div>
+
+        <form id="appointmentForm" class="space-y-4">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <input type="text" name="name" placeholder="Full Name *" required class="appointment-input">
+            <input type="tel" name="phone" placeholder="Phone Number *" required pattern="[0-9+\-\s]{10,15}"
+              class="appointment-input">
+          </div>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <input type="email" name="email" placeholder="Email Address" class="appointment-input">
+            <input type="date" name="date" required class="appointment-input">
+          </div>
+
+          <select name="speciality" required class="appointment-input text-slate-500">
+            <option value="">Select Speciality *</option>
+            <option>Cardiology</option>
+            <option>Neurology</option>
+            <option>Orthopedics</option>
+            <option>Pulmonology</option>
+            <option>Oncology</option>
+            <option>Pediatrics</option>
+            <option>Gynecology</option>
+            <option>Ophthalmology</option>
+            <option>Other</option>
+          </select>
+
+          <textarea name="message" rows="4" placeholder="Briefly describe your concern (optional)"
+            class="appointment-input resize-none"></textarea>
+
+          <button type="submit"
+            class="w-full bg-navy text-white py-4 rounded-xl text-sm font-extrabold hover:bg-medical transition">
+            Request Appointment <i class="fa-solid fa-arrow-right ml-2"></i>
+          </button>
+          <p class="text-[10px] text-slate-400 text-center">Submitting this form does not confirm an appointment. Our
+            team will contact you.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCATION -->
+  <section id="contact" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-3 gap-8 items-center mb-10">
+        <div class="lg:col-span-2">
+          <span class="section-label">Find Us</span>
+          <div class="green-line mt-4 mb-5"></div>
+          <h2 class="text-3xl md:text-4xl font-extrabold text-navy">Visit Global Care Hospital</h2>
+          <p class="text-slate-500 text-sm mt-4 leading-7">We are conveniently located at Rustomjee Global City, Virar
+            West.</p>
+        </div>
+        <div>
+          <a href="https://maps.app.goo.gl/" target="_blank" rel="noopener"
+            class="inline-flex bg-green text-navy px-6 py-4 rounded-full text-sm font-bold hover:bg-navy hover:text-white transition">
+            Get Directions <i class="fa-solid fa-location-arrow ml-2"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="rounded-2xl overflow-hidden h-[300px] md:h-[400px] bg-mist">
+        <iframe src="https://www.google.com/maps?q=Rustomjee%20Global%20City%20Virar%20West%20Maharashtra&output=embed"
+          width="100%" height="100%" style="border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#102E40] text-white pt-16 pb-7">
+    <div class="max-w-7xl mx-auto px-6">
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12">
+
+        <div class="lg:col-span-1">
+          <div class="bg-white rounded-xl inline-block p-2">
+            <img src="https://ik.imagekit.io/iuiy6mihw/global%20care/global_care_logo.jpeg" alt="Global Care Hospital"
+              class="h-[65px] w-auto">
+          </div>
+          <p class="text-white/60 text-xs leading-7 mt-6 max-w-xs">Your health, our priority. Committed to advanced
+            healthcare, trusted expertise and compassionate patient care.</p>
+          <div class="flex gap-3 mt-6">
+            <a href="#" aria-label="Facebook"
+              class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-sm hover:bg-green hover:text-navy transition"><i
+                class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"
+              class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-sm hover:bg-green hover:text-navy transition"><i
+                class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"
+              class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-sm hover:bg-green hover:text-navy transition"><i
+                class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="font-extrabold text-sm mb-6">Quick Links</h4>
+          <ul class="space-y-4 text-xs text-white/60">
+            <li><a href="#about" class="hover:text-green transition">About Us</a></li>
+            <li><a href="#specialities" class="hover:text-green transition">Medical Specialities</a></li>
+            <li><a href="#facilities" class="hover:text-green transition">Our Facilities</a></li>
+            <li><a href="#packages" class="hover:text-green transition">Health Packages</a></li>
+            <li><a href="#gallery" class="hover:text-green transition">Gallery</a></li>
+            <li><a href="#appointment" class="hover:text-green transition">Book Appointment</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-extrabold text-sm mb-6">Our Services</h4>
+          <ul class="space-y-4 text-xs text-white/60">
+            <li>Cardiology</li>
+            <li>Neurology</li>
+            <li>Orthopedics</li>
+            <li>Pulmonology</li>
+            <li>Oncology</li>
+            <li>Women's & Child Healthcare</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-extrabold text-sm mb-6">Contact Information</h4>
+          <ul class="space-y-5 text-xs text-white/60">
+            <li class="flex gap-3 items-start">
+              <i class="fa-solid fa-location-dot text-green mt-1"></i>
+              <span>Rustomjee L1, Evershine Global City, Virar West, Palghar, Maharashtra - 401303</span>
+            </li>
+            <li class="flex gap-3 items-center">
+              <i class="fa-solid fa-phone text-green"></i>
+              <a href="tel:+919156005885" class="hover:text-green">+91 91560 05885</a>
+            </li>
+            <li class="flex gap-3 items-center">
+              <i class="fa-regular fa-envelope text-green"></i>
+              <a href="mailto:care@globalcarehospital.co.in"
+                class="hover:text-green break-all">care@globalcarehospital.co.in</a>
+            </li>
+            <li class="flex gap-3 items-center">
+              <i class="fa-solid fa-truck-medical text-red"></i>
+              <span>24/7 Emergency Assistance</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div
+        class="border-t border-white/10 pt-7 flex flex-col md:flex-row justify-between gap-4 text-[11px] text-white/40">
+        <p>© 2026 Global Care Hospital. All Rights Reserved.</p>
+        <div class="flex gap-5">
+          <a href="#" class="hover:text-white">Privacy Policy</a>
+          <a href="#" class="hover:text-white">Terms & Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP / CALL -->
+  <div class="fixed bottom-5 right-5 z-40 flex flex-col gap-3">
+    <a href="https://wa.me/919156005885" target="_blank" rel="noopener" aria-label="WhatsApp"
+      class="w-12 h-12 rounded-full bg-[#25D366] text-white text-2xl flex items-center justify-center shadow-lg hover:scale-110 transition">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+    <a href="tel:+919156005885" aria-label="Call hospital"
+      class="w-12 h-12 rounded-full bg-red text-white text-lg flex items-center justify-center shadow-lg hover:scale-110 transition">
+      <i class="fa-solid fa-phone"></i>
+    </a>
+  </div>
+
+  <!-- BACK TO TOP -->
+  <button id="backToTop" aria-label="Back to top"
+    class="fixed bottom-5 left-5 z-40 w-11 h-11 rounded-full bg-navy text-white shadow-lg hidden hover:bg-medical transition">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 850,
+      once: true,
+      offset: 70,
+      easing: 'ease-out-cubic'
+    });
+
+    const navbar = document.getElementById('navbar');
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const backToTop = document.getElementById('backToTop');
+
+    let previousScroll = window.scrollY;
+
+    function closeMobileMenu() {
+      mobileMenu.classList.add('hidden');
+      menuBtn.setAttribute('aria-expanded', 'false');
+      menuBtn.innerHTML = '<i class="fa-solid fa-bars"></i>';
+    }
+
+    menuBtn.addEventListener('click', () => {
+      const isOpening = mobileMenu.classList.contains('hidden');
+
+      mobileMenu.classList.toggle('hidden');
+      menuBtn.setAttribute('aria-expanded', String(isOpening));
+      menuBtn.innerHTML = isOpening
+        ? '<i class="fa-solid fa-xmark"></i>'
+        : '<i class="fa-solid fa-bars"></i>';
+    });
+
+    // Close menu when any mobile navigation link is selected
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', closeMobileMenu);
+    });
+
+    // Close menu on outside click
+    document.addEventListener('click', (event) => {
+      if (!mobileMenu.classList.contains('hidden') &&
+        !mobileMenu.contains(event.target) &&
+        !menuBtn.contains(event.target)) {
+        closeMobileMenu();
+      }
+    });
+
+    // Navbar style, mobile auto-close on scroll, and back-to-top
+    window.addEventListener('scroll', () => {
+      const currentScroll = window.scrollY;
+
+      navbar.classList.toggle('scrolled', currentScroll > 30);
+      backToTop.classList.toggle('hidden', currentScroll < 450);
+
+      // Automatically close an open mobile menu when the user scrolls
+      if (Math.abs(currentScroll - previousScroll) > 5 &&
+        window.innerWidth < 1024 &&
+        !mobileMenu.classList.contains('hidden')) {
+        closeMobileMenu();
+      }
+
+      previousScroll = currentScroll;
+    }, { passive: true });
+
+    // Close menu when switching to desktop
+    window.addEventListener('resize', () => {
+      if (window.innerWidth >= 1024) closeMobileMenu();
+    });
+
+    backToTop.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // Demo appointment form: connect to a backend before publishing
+    document.getElementById('appointmentForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      alert('Thank you! Your appointment request has been received in this demo. Please connect the form to the hospital backend before publishing.');
+    });
+  </script>
+
+</body>
+
+</html>
