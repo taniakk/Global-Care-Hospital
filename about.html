@@ -1,0 +1,1089 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>About Us | Global Care Hospital, Virar</title>
+  <meta name="description" content="Get to know Global Care Hospital, Virar. Explore our patient-first approach, multispeciality healthcare, expert medical team and advanced hospital facilities.">
+  <meta name="keywords" content="About Global Care Hospital, Global Care Hospital Virar, Multispeciality Hospital Virar, Healthcare in Virar">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://globalcarehospital.co.in/about-us.html">
+
+  <link rel="icon" href="https://ik.imagekit.io/iuiy6mihw/global%20care/global_care_logo.jpeg">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: '#102E40',
+            'navy-light': '#173E53',
+            medical: '#2C86A5',
+            green: '#A9D66E',
+            mist: '#F3F7F8',
+            gold: '#D4B56C'
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            jakarta: ['Plus Jakarta Sans', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 100px;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
+
+    .font-heading {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    #navbar {
+      transition: all .3s ease;
+    }
+
+    #navbar.scrolled {
+      background: rgba(255,255,255,.97);
+      box-shadow: 0 8px 30px rgba(16,46,64,.09);
+    }
+
+    .section-label {
+      color: #2C86A5;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+    }
+
+    .green-line {
+      height: 3px;
+      width: 48px;
+      background: #A9D66E;
+      border-radius: 10px;
+    }
+
+    .about-hero {
+      background:
+        linear-gradient(90deg, rgba(9,35,50,.94) 0%, rgba(9,35,50,.82) 48%, rgba(9,35,50,.35) 100%),
+        url('https://ik.imagekit.io/iuiy6mihw/global%20care/globalcare_reception.jpeg?updatedAt=1798370977625');
+      background-size: cover;
+      background-position: center;
+    }
+
+    .image-overlay {
+      background: linear-gradient(180deg, transparent 45%, rgba(8,34,48,.8) 100%);
+    }
+
+    .about-card {
+      transition: transform .35s ease, box-shadow .35s ease;
+    }
+
+    .about-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 45px rgba(16,46,64,.1);
+    }
+
+    .feature-icon {
+      transition: all .3s ease;
+    }
+
+    .about-card:hover .feature-icon {
+      background: #A9D66E;
+      color: #102E40;
+    }
+
+    .value-card {
+      border: 1px solid #e6eef0;
+      transition: all .3s ease;
+    }
+
+    .value-card:hover {
+      border-color: #A9D66E;
+      transform: translateY(-5px);
+    }
+
+    @media(max-width: 640px) {
+      .about-hero {
+        background-position: 62% center;
+      }
+    }
+  </style>
+</head>
+
+<body class="bg-white text-slate-700">
+
+
+<!-- NAVBAR -->
+<header id="navbar" class="navbar fixed top-0 left-0 w-full z-50 bg-white">
+
+  <div class="max-w-7xl mx-auto px-5 lg:px-6">
+
+    <div class="h-[82px] flex justify-between items-center">
+
+      <!-- LOGO -->
+      <a href="/index.html" class="flex items-center shrink-0">
+        <img
+          src="https://ik.imagekit.io/iuiy6mihw/global%20care/global_care_logo.jpeg"
+          alt="Global Care Hospital"
+          class="h-[60px] md:h-[68px] w-auto object-contain">
+      </a>
+
+      <!-- DESKTOP NAVIGATION -->
+      <nav class="hidden lg:flex items-center gap-7 text-[13px] font-semibold text-navy">
+
+        <a href="/index.html" data-nav-path="/index.html" class="nav-link hover:text-medical transition">Home</a>
+
+        <a href="/about.html" data-nav-path="/about.html" class="nav-link is-active hover:text-medical transition">About Us</a>
+
+        <!-- SPECIALITIES DROPDOWN -->
+<div class="relative group">
+
+  <a href="/specialities.html"
+    class="flex items-center gap-1.5 hover:text-medical transition">
+    Specialities
+    <i class="fa-solid fa-chevron-down text-[10px] transition-transform duration-300 group-hover:rotate-180"></i>
+  </a>
+
+  <div class="absolute left-0 top-full pt-4 w-56 opacity-0 invisible
+    group-hover:opacity-100 group-hover:visible
+    transition-all duration-300 z-50">
+
+    <div class="bg-white rounded-xl shadow-xl border border-slate-100 py-3">
+
+      <a href="/cardiology.html" class="block px-5 py-2.5 text-sm hover:bg-mist hover:text-medical transition">Cardiology</a>
+      <a href="/neurology.html" class="block px-5 py-2.5 text-sm hover:bg-mist hover:text-medical transition">Neurology</a>
+      <a href="/orthopedics.html" class="block px-5 py-2.5 text-sm hover:bg-mist hover:text-medical transition">Orthopedics</a>
+      <a href="/pulmonology.html" class="block px-5 py-2.5 text-sm hover:bg-mist hover:text-medical transition">Pulmonology</a>
+      <a href="/oncology.html" class="block px-5 py-2.5 text-sm hover:bg-mist hover:text-medical transition">Oncology</a>
+      <a href="/pediatrics.html" class="block px-5 py-2.5 text-sm hover:bg-mist hover:text-medical transition">Pediatrics</a>
+      <a href="/gynecology.html" class="block px-5 py-2.5 text-sm hover:bg-mist hover:text-medical transition">Gynecology</a>
+      <a href="/ophthalmology.html" class="block px-5 py-2.5 text-sm hover:bg-mist hover:text-medical transition">Ophthalmology</a>
+
+    </div>
+  </div>
+</div>
+
+        <a href="/facilities.html" data-nav-path="/facilities.html" class="nav-link hover:text-medical transition">Facilities</a>
+
+        <a href="/index.html#packages" class="nav-link hover:text-medical transition">Health Packages</a>
+
+        <a href="/index.html#gallery" class="nav-link hover:text-medical transition">Gallery</a>
+
+        <a href="/contact.html" data-nav-path="/contact.html" class="nav-link hover:text-medical transition">Contact</a>
+
+      </nav>
+
+      <!-- DESKTOP BUTTONS -->
+      <div class="hidden lg:flex items-center gap-4">
+
+        <a href="tel:+919156005885" class="text-navy text-sm font-bold">
+          <i class="fa-solid fa-phone-volume text-green mr-2"></i>
+          Emergency
+        </a>
+
+        <a href="/contact.html"
+          class="bg-navy text-white px-5 py-3 rounded-full text-xs font-bold hover:bg-medical transition">
+          Book Appointment
+          <i class="fa-solid fa-arrow-right ml-2"></i>
+        </a>
+
+      </div>
+
+      <!-- MOBILE BUTTON -->
+      <button id="menuBtn"
+        type="button"
+        aria-label="Open navigation"
+        aria-expanded="false"
+        class="lg:hidden w-11 h-11 rounded-xl bg-mist text-navy text-xl flex items-center justify-center">
+
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+    </div>
+
+    <!-- MOBILE MENU -->
+    <div id="mobileMenu" class="hidden lg:hidden pb-5 bg-white max-h-[calc(100vh-82px)] overflow-y-auto">
+
+      <div class="border-t border-slate-100 pt-3 flex flex-col gap-1">
+
+        <a href="/index.html" data-nav-path="/index.html" class="mobile-link">Home</a>
+
+        <a href="/about.html" data-nav-path="/about.html" class="mobile-link">About Us</a>
+
+     <!-- MOBILE SPECIALITIES DROPDOWN -->
+<div class="mobile-specialities">
+
+  <button id="mobileSpecialitiesBtn"
+    type="button"
+    aria-expanded="false"
+    class="w-full flex items-center justify-between mobile-link text-left">
+
+    <span>Specialities</span>
+
+    <i id="mobileSpecialitiesIcon"
+      class="fa-solid fa-chevron-down text-xs transition-transform duration-300">
+    </i>
+
+  </button>
+
+  <div id="mobileSpecialitiesMenu"
+    class="hidden mt-1 ml-3 pl-3 border-l-2 border-[#2C86A5]">
+
+    <a href="/specialities.html"
+      class="block py-2.5 px-3 text-sm font-bold text-medical hover:bg-mist rounded-lg transition">
+      All Specialities
+    </a>
+
+    <a href="/cardiology.html" class="block py-2.5 px-3 text-sm text-slate-600 hover:text-medical hover:bg-mist rounded-lg transition">Cardiology</a>
+
+    <a href="/neurology.html" class="block py-2.5 px-3 text-sm text-slate-600 hover:text-medical hover:bg-mist rounded-lg transition">Neurology</a>
+
+    <a href="/orthopedics.html" class="block py-2.5 px-3 text-sm text-slate-600 hover:text-medical hover:bg-mist rounded-lg transition">Orthopedics</a>
+
+    <a href="/pulmonology.html" class="block py-2.5 px-3 text-sm text-slate-600 hover:text-medical hover:bg-mist rounded-lg transition">Pulmonology</a>
+
+    <a href="/oncology.html" class="block py-2.5 px-3 text-sm text-slate-600 hover:text-medical hover:bg-mist rounded-lg transition">Oncology</a>
+
+    <a href="/pediatrics.html" class="block py-2.5 px-3 text-sm text-slate-600 hover:text-medical hover:bg-mist rounded-lg transition">Pediatrics</a>
+
+    <a href="/gynecology.html" class="block py-2.5 px-3 text-sm text-slate-600 hover:text-medical hover:bg-mist rounded-lg transition">Gynecology</a>
+
+    <a href="/ophthalmology.html" class="block py-2.5 px-3 text-sm text-slate-600 hover:text-medical hover:bg-mist rounded-lg transition">Ophthalmology</a>
+
+  </div>
+</div>
+
+        <a href="/facilities.html" data-nav-path="/facilities.html" class="mobile-link">Facilities</a>
+
+        <a href="/index.html#packages" class="mobile-link">Health Packages</a>
+
+        <a href="/index.html#gallery" class="mobile-link">Gallery</a>
+
+        <a href="/contact.html" data-nav-path="/contact.html" class="mobile-link">Contact</a>
+
+        <a href="/contact.html"
+          class="block mt-3 text-center bg-navy text-white py-3 rounded-xl text-sm font-bold">
+          Book Appointment
+          <i class="fa-solid fa-arrow-right ml-2"></i>
+        </a>
+
+        <a href="tel:+919156005885"
+          class="block mt-3 text-center bg-red-600 text-white py-3 rounded-xl text-sm font-bold">
+          <i class="fa-solid fa-phone mr-2"></i>
+          Emergency Assistance
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</header>
+
+<style>
+  .nav-link.is-active {
+    position: relative;
+    color: #2C86A5;
+  }
+
+  .nav-link.is-active::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -7px;
+    height: 2px;
+    background-color: #2C86A5;
+  }
+
+  .mobile-link {
+    display: block;
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #102E40;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  .mobile-link:hover,
+  .mobile-link:active {
+    background-color: #F3F7F8;
+    color: #2C86A5;
+  }
+
+  .mobile-link.is-active {
+    color: #2C86A5;
+    font-weight: 700;
+    background-color: #F3F7F8;
+  }
+</style>
+
+
+
+
+  <!-- ================= PAGE HERO ================= -->
+  <section class="about-hero min-h-[440px] md:min-h-[540px] flex items-center relative pt-24">
+
+    <div class="max-w-7xl mx-auto px-6 w-full py-20">
+      <div class="max-w-2xl" data-aos="fade-up">
+
+        <div class="flex items-center gap-3 mb-6">
+          <span class="w-9 h-[2px] bg-green"></span>
+          <span class="text-green text-xs font-extrabold tracking-[.22em] uppercase">
+            About Global Care Hospital
+          </span>
+        </div>
+
+        <h1 class="font-heading text-white text-4xl sm:text-5xl md:text-6xl font-extrabold leading-[1.13]">
+          Healthcare Built Around
+          <span class="text-green">You.</span>
+        </h1>
+
+        <p class="text-white/75 text-sm md:text-base leading-8 mt-7 max-w-xl">
+          Bringing together medical expertise, advanced healthcare facilities
+          and compassionate support to care for individuals and families.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-3 mt-9 text-xs text-white/70">
+          <a href="index.html" class="hover:text-green transition">Home</a>
+          <i class="fa-solid fa-chevron-right text-[9px]"></i>
+          <span class="text-green font-bold">About Us</span>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="absolute bottom-0 left-0 w-full h-2 bg-green/80"></div>
+  </section>
+
+
+  <!-- ================= INTRODUCTION ================= -->
+  <section class="py-20 md:py-28 bg-white overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6">
+
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+
+        <!-- IMAGE -->
+        <div class="relative" data-aos="fade-right">
+
+          <div class="rounded-[28px] overflow-hidden h-[330px] sm:h-[420px] md:h-[510px]">
+            <img
+              src="https://ik.imagekit.io/iuiy6mihw/global%20care/globalcare_home.jpeg"
+              alt="Global Care Hospital healthcare facilities"
+              class="w-full h-full object-cover">
+          </div>
+
+          <div class="absolute -bottom-5 right-4 sm:right-7 bg-white shadow-xl rounded-2xl p-5 sm:p-6 max-w-[230px]">
+            <div class="flex items-center gap-3">
+              <div class="w-11 h-11 rounded-xl bg-green/25 flex items-center justify-center text-navy text-xl shrink-0">
+                <i class="fa-solid fa-heart-pulse"></i>
+              </div>
+              <div>
+                <p class="font-heading font-extrabold text-navy text-sm">Patient First</p>
+                <p class="text-slate-400 text-[10px] mt-1">Our approach to care</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- CONTENT -->
+        <div class="pt-5 lg:pt-0" data-aos="fade-left">
+
+          <span class="section-label">Who We Are</span>
+          <div class="green-line mt-4 mb-6"></div>
+
+          <h2 class="font-heading text-3xl md:text-4xl lg:text-[42px] leading-tight font-extrabold text-navy">
+            A Commitment to Better Healthcare and Better Lives.
+          </h2>
+
+          <p class="text-slate-500 text-sm md:text-base leading-8 mt-7">
+            Global Care Hospital is a multispeciality healthcare institution
+            in Virar, bringing together a wide range of medical specialities
+            and healthcare services under one roof.
+          </p>
+
+          <p class="text-slate-500 text-sm md:text-base leading-8 mt-4">
+            With a focus on patient-first care, we aim to make healthcare
+            accessible through medical expertise, modern infrastructure
+            and a supportive environment for patients and their families.
+          </p>
+
+          <p class="text-slate-500 text-sm md:text-base leading-8 mt-4">
+            We believe that good healthcare is not only about treatment.
+            It is also about listening, understanding individual needs
+            and supporting patients throughout their healthcare journey.
+          </p>
+
+          <a href="/contact.html"
+             class="inline-flex items-center gap-3 mt-8 bg-navy text-white px-7 py-4 rounded-full text-sm font-bold hover:bg-medical transition">
+            Explore Our Specialities
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================= HOSPITAL AT A GLANCE ================= -->
+  <section class="py-16 md:py-20 bg-mist">
+    <div class="max-w-7xl mx-auto px-6">
+
+      <div class="text-center max-w-2xl mx-auto mb-12" data-aos="fade-up">
+        <span class="section-label">Global Care at a Glance</span>
+        <div class="green-line mx-auto mt-4 mb-5"></div>
+        <h2 class="font-heading text-3xl md:text-4xl font-extrabold text-navy">
+          A Broad Spectrum of Healthcare
+        </h2>
+        <p class="text-slate-500 text-sm leading-7 mt-4">
+          Multiple specialities and a dedicated medical team, working
+          towards comprehensive healthcare for our community.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-5 md:gap-7">
+
+        <div class="bg-white rounded-2xl p-7 md:p-9 text-center shadow-sm" data-aos="fade-up">
+          <div class="text-4xl md:text-5xl font-heading font-extrabold text-navy">
+            35<span class="text-medical">+</span>
+          </div>
+          <p class="text-slate-500 text-sm font-semibold mt-3">Medical Specialities</p>
+          <div class="w-10 h-[3px] bg-green rounded-full mx-auto mt-5"></div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-7 md:p-9 text-center shadow-sm" data-aos="fade-up" data-aos-delay="100">
+          <div class="text-4xl md:text-5xl font-heading font-extrabold text-navy">
+            20<span class="text-medical">+</span>
+          </div>
+          <p class="text-slate-500 text-sm font-semibold mt-3">Expert Doctors</p>
+          <div class="w-10 h-[3px] bg-green rounded-full mx-auto mt-5"></div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-7 md:p-9 text-center shadow-sm" data-aos="fade-up" data-aos-delay="200">
+          <div class="text-4xl md:text-5xl font-heading font-extrabold text-navy">
+            24<span class="text-medical">/7</span>
+          </div>
+          <p class="text-slate-500 text-sm font-semibold mt-3">Emergency Assistance</p>
+          <div class="w-10 h-[3px] bg-green rounded-full mx-auto mt-5"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================= OUR APPROACH ================= -->
+  <section class="py-20 md:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+
+      <div class="max-w-2xl mx-auto text-center mb-14" data-aos="fade-up">
+        <span class="section-label">Our Approach</span>
+        <div class="green-line mx-auto mt-4 mb-5"></div>
+        <h2 class="font-heading text-3xl md:text-4xl font-extrabold text-navy">
+          Care That Goes Beyond Treatment
+        </h2>
+        <p class="text-slate-500 text-sm md:text-base leading-7 mt-5">
+          Every patient deserves attention, respect and thoughtful medical care.
+          These principles guide the way we approach healthcare.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+
+        <!-- CARD 1 -->
+        <div class="about-card bg-white border border-slate-100 rounded-2xl p-7 md:p-8" data-aos="fade-up">
+          <div class="feature-icon w-14 h-14 rounded-2xl bg-mist text-medical flex items-center justify-center text-2xl mb-7">
+            <i class="fa-solid fa-user-heart"></i>
+          </div>
+          <h3 class="font-heading text-lg font-extrabold text-navy">
+            Patient-First Care
+          </h3>
+          <p class="text-slate-500 text-sm leading-7 mt-3">
+            Understanding individual needs and making patients feel heard,
+            respected and supported.
+          </p>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="about-card bg-white border border-slate-100 rounded-2xl p-7 md:p-8" data-aos="fade-up" data-aos-delay="100">
+          <div class="feature-icon w-14 h-14 rounded-2xl bg-mist text-medical flex items-center justify-center text-2xl mb-7">
+            <i class="fa-solid fa-user-doctor"></i>
+          </div>
+          <h3 class="font-heading text-lg font-extrabold text-navy">
+            Medical Expertise
+          </h3>
+          <p class="text-slate-500 text-sm leading-7 mt-3">
+            Access to a diverse range of medical specialities and
+            experienced healthcare professionals.
+          </p>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="about-card bg-white border border-slate-100 rounded-2xl p-7 md:p-8" data-aos="fade-up" data-aos-delay="200">
+          <div class="feature-icon w-14 h-14 rounded-2xl bg-mist text-medical flex items-center justify-center text-2xl mb-7">
+            <i class="fa-solid fa-hospital"></i>
+          </div>
+          <h3 class="font-heading text-lg font-extrabold text-navy">
+            Modern Facilities
+          </h3>
+          <p class="text-slate-500 text-sm leading-7 mt-3">
+            Healthcare supported by modern infrastructure, diagnostics
+            and medical technology.
+          </p>
+        </div>
+
+        <!-- CARD 4 -->
+        <div class="about-card bg-white border border-slate-100 rounded-2xl p-7 md:p-8" data-aos="fade-up" data-aos-delay="300">
+          <div class="feature-icon w-14 h-14 rounded-2xl bg-mist text-medical flex items-center justify-center text-2xl mb-7">
+            <i class="fa-solid fa-hand-holding-heart"></i>
+          </div>
+          <h3 class="font-heading text-lg font-extrabold text-navy">
+            Compassionate Support
+          </h3>
+          <p class="text-slate-500 text-sm leading-7 mt-3">
+            Creating a reassuring environment for patients and their
+            families throughout their care journey.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================= OUR VALUES ================= -->
+  <section class="py-20 md:py-24 bg-mist">
+    <div class="max-w-7xl mx-auto px-6">
+
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+
+        <div data-aos="fade-right">
+          <span class="section-label">What Guides Us</span>
+          <div class="green-line mt-4 mb-6"></div>
+
+          <h2 class="font-heading text-3xl md:text-4xl font-extrabold text-navy leading-tight">
+            The Values Behind Every Patient Interaction
+          </h2>
+
+          <p class="text-slate-500 text-sm md:text-base leading-8 mt-6">
+            Healthcare is built on trust. From the first interaction
+            to ongoing treatment and support, we believe that the
+            patient experience should be guided by respect, responsibility
+            and a genuine commitment to care.
+          </p>
+
+          <a href="index.html#appointment"
+             class="inline-flex items-center gap-3 mt-8 text-navy font-bold text-sm hover:text-medical transition">
+            Connect With Our Team
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-4" data-aos="fade-left">
+
+          <div class="value-card bg-white p-7 rounded-2xl">
+            <div class="text-medical text-2xl mb-5">
+              <i class="fa-solid fa-heart"></i>
+            </div>
+            <h3 class="font-heading text-lg font-extrabold text-navy">Compassion</h3>
+            <p class="text-slate-500 text-sm leading-7 mt-3">
+              Treating every individual with kindness and understanding.
+            </p>
+          </div>
+
+          <div class="value-card bg-white p-7 rounded-2xl">
+            <div class="text-medical text-2xl mb-5">
+              <i class="fa-solid fa-shield-heart"></i>
+            </div>
+            <h3 class="font-heading text-lg font-extrabold text-navy">Trust</h3>
+            <p class="text-slate-500 text-sm leading-7 mt-3">
+              Building confidence through responsible and respectful care.
+            </p>
+          </div>
+
+          <div class="value-card bg-white p-7 rounded-2xl">
+            <div class="text-medical text-2xl mb-5">
+              <i class="fa-solid fa-award"></i>
+            </div>
+            <h3 class="font-heading text-lg font-extrabold text-navy">Excellence</h3>
+            <p class="text-slate-500 text-sm leading-7 mt-3">
+              Striving for quality across medical services and patient care.
+            </p>
+          </div>
+
+          <div class="value-card bg-white p-7 rounded-2xl">
+            <div class="text-medical text-2xl mb-5">
+              <i class="fa-solid fa-people-group"></i>
+            </div>
+            <h3 class="font-heading text-lg font-extrabold text-navy">Teamwork</h3>
+            <p class="text-slate-500 text-sm leading-7 mt-3">
+              Bringing healthcare professionals together for coordinated care.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================= SPECIALITIES CTA ================= -->
+  <section class="py-20 md:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+
+      <div class="relative overflow-hidden rounded-[28px] bg-navy px-7 py-12 md:px-14 md:py-16">
+
+        <div class="absolute -right-20 -top-24 w-72 h-72 rounded-full border-[35px] border-white/5"></div>
+        <div class="absolute right-20 -bottom-32 w-64 h-64 rounded-full bg-medical/20 blur-3xl"></div>
+
+        <div class="relative z-10 grid lg:grid-cols-2 gap-9 items-center">
+
+          <div data-aos="fade-right">
+            <span class="text-green text-xs font-extrabold uppercase tracking-[.2em]">
+              Your Health Matters
+            </span>
+
+            <h2 class="font-heading text-3xl md:text-4xl font-extrabold text-white leading-tight mt-4">
+              The Right Care Begins With the Right Connection.
+            </h2>
+
+            <p class="text-white/65 text-sm leading-7 mt-5 max-w-xl">
+              Explore our medical specialities or connect with our team
+              to take the next step in your healthcare journey.
+            </p>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-4 lg:justify-end" data-aos="fade-left">
+
+            <a href="/contact.html"
+               class="inline-flex justify-center items-center gap-3 bg-green text-navy px-7 py-4 rounded-full text-sm font-extrabold hover:bg-white transition">
+              Book Appointment
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+            
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- FOOTER -->
+<footer class="bg-[#102E40] text-white pt-16 pb-7">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12">
+
+      <!-- BRAND -->
+      <div class="lg:col-span-1">
+     <a href="/index.html" class="inline-block">
+  <div class="bg-white rounded-xl inline-block p-2">
+    <img
+      src="https://ik.imagekit.io/iuiy6mihw/global%20care/global_care_logo.jpeg"
+      alt="Global Care Hospital"
+      class="h-[65px] w-auto">
+  </div>
+</a>
+
+        <p class="text-white/60 text-xs leading-7 mt-6 max-w-xs">
+          Your health, our priority. Committed to advanced healthcare,
+          trusted expertise and compassionate patient care.
+        </p>
+
+        <!-- SOCIAL LINKS -->
+        <div class="flex gap-3 mt-6">
+
+          <!-- Instagram -->
+          <a href="https://www.instagram.com/globalcarehospitalvirar/"
+            target="_blank" rel="noopener noreferrer"
+            aria-label="Instagram"
+            class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-sm hover:bg-green hover:text-navy transition">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+
+          <!-- WhatsApp -->
+          <a href="https://wa.me/919156005885"
+            target="_blank" rel="noopener noreferrer"
+            aria-label="WhatsApp"
+            class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-sm hover:bg-green hover:text-navy transition">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+
+          <!-- Location -->
+          <a href="https://www.google.com/maps/dir/?api=1&destination=RUSTOMJEE+L1%2C+Evershine+Global+City%2C+Rustomjee+Global+City%2C+Virar+West%2C+Vasai-Virar%2C+Palghar%2C+Maharashtra+401303"
+            target="_blank" rel="noopener noreferrer"
+            aria-label="Hospital Location"
+            class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-sm hover:bg-green hover:text-navy transition">
+            <i class="fa-solid fa-location-dot"></i>
+          </a>
+
+        </div>
+      </div>
+
+      <!-- QUICK LINKS -->
+      <div>
+        <h4 class="font-extrabold text-sm mb-6">Quick Links</h4>
+        <ul class="space-y-4 text-xs text-white/60">
+          <li><a href="#about" class="hover:text-green transition">About Us</a></li>
+          <li><a href="#specialities" class="hover:text-green transition">Medical Specialities</a></li>
+          <li><a href="#facilities" class="hover:text-green transition">Our Facilities</a></li>
+          <li><a href="#packages" class="hover:text-green transition">Health Packages</a></li>
+          <li><a href="#gallery" class="hover:text-green transition">Gallery</a></li>
+          <li><a href="#appointment" class="hover:text-green transition">Book Appointment</a></li>
+        </ul>
+      </div>
+
+      <!-- SERVICES -->
+      <div>
+        <h4 class="font-extrabold text-sm mb-6">Our Services</h4>
+        <ul class="space-y-4 text-xs text-white/60">
+          <li>Cardiology</li>
+          <li>Neurology</li>
+          <li>Orthopedics</li>
+          <li>Pulmonology</li>
+          <li>Oncology</li>
+          <li>Women's & Child Healthcare</li>
+        </ul>
+      </div>
+
+      <!-- CONTACT INFORMATION -->
+      <div>
+        <h4 class="font-extrabold text-sm mb-6">Contact Information</h4>
+        <ul class="space-y-5 text-xs text-white/60">
+
+          <li class="flex gap-3 items-start">
+            <i class="fa-solid fa-location-dot text-green mt-1"></i>
+            <span>
+              Rustomjee L1, Evershine Global City, Virar West,
+              Palghar, Maharashtra - 401303
+            </span>
+          </li>
+
+          <li class="flex gap-3 items-center">
+            <i class="fa-solid fa-phone text-green"></i>
+            <a href="tel:+919156005885" class="hover:text-green">
+              +91 91560 05885
+            </a>
+          </li>
+
+          <li class="flex gap-3 items-center">
+            <i class="fa-regular fa-envelope text-green"></i>
+            <a href="mailto:care@globalcarehospital.co.in"
+              class="hover:text-green break-all">
+              care@globalcarehospital.co.in
+            </a>
+          </li>
+
+          <li class="flex gap-3 items-center">
+            <i class="fa-solid fa-truck-medical text-red"></i>
+            <span>24/7 Emergency Assistance</span>
+          </li>
+
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- COPYRIGHT -->
+    <div class="border-t border-white/10 pt-7 flex flex-col md:flex-row justify-between gap-4 text-[11px] text-white/40">
+      <p>© 2026 Global Care Hospital. All Rights Reserved.</p>
+
+      <div class="flex gap-5">
+        <a href="#" class="hover:text-white">Privacy Policy</a>
+        <a href="#" class="hover:text-white">Terms & Conditions</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+
+<!-- ================= FLOATING WHATSAPP ================= -->
+<a href="https://wa.me/919156005885"
+  target="_blank" rel="noopener noreferrer"
+  aria-label="Chat on WhatsApp"
+  class="fixed bottom-6 right-5 z-40 w-12 h-12 rounded-full bg-[#25D366] text-white text-2xl flex items-center justify-center shadow-lg hover:scale-110 transition">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<!-- ================= BACK TO TOP ================= -->
+<button id="backToTop"
+  aria-label="Back to top"
+  class="fixed bottom-24 right-5 z-50 w-12 h-12 rounded-full bg-[#102E40] text-white shadow-xl flex items-center justify-center hover:bg-[#2C86A5] hover:scale-110 transition-all duration-300 hidden">
+
+  <i class="fa-solid fa-arrow-up"></i>
+
+</button>
+
+  <!-- ================= SCRIPTS ================= -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+
+<!-- ================= ALL SCRIPTS ================= -->
+ <script>
+document.addEventListener('DOMContentLoaded', function () {
+
+  // ================= AOS INITIALIZATION =================
+  if (typeof AOS !== 'undefined') {
+    AOS.init({
+      duration: 850,
+      once: true,
+      offset: 70,
+      easing: 'ease-out-cubic'
+    });
+  }
+
+
+  // ================= NAVBAR ELEMENTS =================
+  const navbar = document.getElementById('navbar');
+
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+
+  const backToTop = document.getElementById('backToTop');
+
+
+  // ================= MOBILE SPECIALITIES DROPDOWN =================
+  const mobileSpecialitiesBtn =
+    document.getElementById('mobileSpecialitiesBtn');
+
+  const mobileSpecialitiesMenu =
+    document.getElementById('mobileSpecialitiesMenu');
+
+  const mobileSpecialitiesIcon =
+    document.getElementById('mobileSpecialitiesIcon');
+
+
+  // ================= CLOSE SPECIALITIES DROPDOWN =================
+  function closeSpecialities() {
+
+    if (mobileSpecialitiesMenu) {
+      mobileSpecialitiesMenu.classList.add('hidden');
+    }
+
+    if (mobileSpecialitiesBtn) {
+      mobileSpecialitiesBtn.setAttribute('aria-expanded', 'false');
+    }
+
+    if (mobileSpecialitiesIcon) {
+      mobileSpecialitiesIcon.classList.remove('rotate-180');
+    }
+
+  }
+
+
+  // ================= TOGGLE SPECIALITIES DROPDOWN =================
+  if (mobileSpecialitiesBtn && mobileSpecialitiesMenu) {
+
+    mobileSpecialitiesBtn.addEventListener('click', function (event) {
+
+      event.preventDefault();
+      event.stopPropagation();
+
+      const isOpening =
+        mobileSpecialitiesMenu.classList.contains('hidden');
+
+      mobileSpecialitiesMenu.classList.toggle('hidden');
+
+      mobileSpecialitiesBtn.setAttribute(
+        'aria-expanded',
+        String(isOpening)
+      );
+
+      if (mobileSpecialitiesIcon) {
+        mobileSpecialitiesIcon.classList.toggle(
+          'rotate-180',
+          isOpening
+        );
+      }
+
+    });
+
+  }
+
+
+  // ================= OPEN MOBILE MENU =================
+  function openMenu() {
+
+    if (!mobileMenu || !menuBtn) return;
+
+    mobileMenu.classList.remove('hidden');
+
+    menuBtn.setAttribute('aria-expanded', 'true');
+    menuBtn.setAttribute('aria-label', 'Close navigation');
+
+    menuBtn.innerHTML = '<i class="fa-solid fa-xmark"></i>';
+
+  }
+
+
+  // ================= CLOSE MOBILE MENU =================
+  function closeMenu() {
+
+    if (!mobileMenu || !menuBtn) return;
+
+    mobileMenu.classList.add('hidden');
+
+    menuBtn.setAttribute('aria-expanded', 'false');
+    menuBtn.setAttribute('aria-label', 'Open navigation');
+
+    menuBtn.innerHTML = '<i class="fa-solid fa-bars"></i>';
+
+    closeSpecialities();
+
+  }
+
+
+  // ================= HAMBURGER MENU TOGGLE =================
+  if (menuBtn && mobileMenu) {
+
+    menuBtn.addEventListener('click', function (event) {
+
+      event.stopPropagation();
+
+      if (mobileMenu.classList.contains('hidden')) {
+        openMenu();
+      } else {
+        closeMenu();
+      }
+
+    });
+
+  }
+
+
+  // ================= CLOSE MENU AFTER LINK CLICK =================
+  if (mobileMenu) {
+
+    mobileMenu.querySelectorAll('a').forEach(function (link) {
+
+      link.addEventListener('click', function () {
+        closeMenu();
+      });
+
+    });
+
+  }
+
+
+  // ================= CLOSE MENU ON OUTSIDE CLICK =================
+  document.addEventListener('click', function (event) {
+
+    if (
+      mobileMenu &&
+      menuBtn &&
+      !mobileMenu.classList.contains('hidden') &&
+      !mobileMenu.contains(event.target) &&
+      !menuBtn.contains(event.target)
+    ) {
+      closeMenu();
+    }
+
+  });
+
+
+  // ================= CLOSE MENU ON ESCAPE =================
+  document.addEventListener('keydown', function (event) {
+
+    if (event.key === 'Escape') {
+      closeMenu();
+    }
+
+  });
+
+
+  // ================= CLOSE MENU ON DESKTOP RESIZE =================
+  window.addEventListener('resize', function () {
+
+    if (window.innerWidth >= 1024) {
+      closeMenu();
+    }
+
+  });
+
+
+  // ================= SCROLL EFFECTS =================
+  let previousScroll = window.scrollY;
+
+  window.addEventListener('scroll', function () {
+
+    const currentScroll = window.scrollY;
+
+    // Navbar scroll effect
+    if (navbar) {
+      navbar.classList.toggle('scrolled', currentScroll > 30);
+    }
+
+    // Automatically close mobile menu when scrolling
+    if (
+      window.innerWidth < 1024 &&
+      mobileMenu &&
+      !mobileMenu.classList.contains('hidden') &&
+      Math.abs(currentScroll - previousScroll) > 5
+    ) {
+      closeMenu();
+    }
+
+    previousScroll = currentScroll;
+
+    // Back to Top visibility
+    if (backToTop) {
+      backToTop.classList.toggle('hidden', currentScroll < 450);
+    }
+
+  }, { passive: true });
+
+
+  // ================= BACK TO TOP =================
+  if (backToTop) {
+
+    backToTop.addEventListener('click', function () {
+
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+      });
+
+    });
+
+  }
+
+});
+</script>
+
+</body>
+</html>

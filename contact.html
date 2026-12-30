@@ -1,0 +1,1332 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Contact Us | Global Care Hospital</title>
+  <meta name="description" content="Contact Global Care Hospital in Virar for appointments, healthcare enquiries and assistance.">
+  <meta name="keywords" content="Contact Global Care Hospital, Global Care Hospital Virar, hospital appointment, hospital in Virar">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: '#173B50',
+            deep: '#102E40',
+            medical: '#2C86A5',
+            green: '#83B947',
+            red: '#E65359',
+            mist: '#F2F7FA',
+            ink: '#243746'
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            jakarta: ['Plus Jakarta Sans', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    * { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: #243746;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    .navbar {
+      box-shadow: 0 5px 25px rgba(16, 46, 64, .07);
+    }
+
+    .nav-link {
+      position: relative;
+      transition: .3s ease;
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: -7px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: #83B947;
+      transition: .3s ease;
+    }
+
+    .nav-link:hover::after,
+    .nav-link.active::after {
+      width: 100%;
+    }
+
+    .form-control {
+      width: 100%;
+      border: 1px solid #DCE6EC;
+      background: #F8FAFB;
+      border-radius: 10px;
+      padding: 14px 16px;
+      outline: none;
+      font-size: 14px;
+      transition: .25s ease;
+      color: #243746;
+    }
+
+    .form-control:focus {
+      border-color: #2C86A5;
+      background: #fff;
+      box-shadow: 0 0 0 3px rgba(44, 134, 165, .10);
+    }
+
+    .form-control::placeholder {
+      color: #94A3AD;
+    }
+
+    .map-frame iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .contact-detail {
+      transition: .3s ease;
+    }
+
+    .contact-detail:hover .detail-icon {
+      background: #2C86A5;
+      color: white;
+    }
+
+    .detail-icon {
+      transition: .3s ease;
+    }
+
+    #backToTop {
+      opacity: 0;
+      visibility: hidden;
+      transition: .3s ease;
+    }
+
+    #backToTop.show {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    @media (max-width: 767px) {
+      .mobile-menu {
+        max-height: calc(100vh - 82px);
+        overflow-y: auto;
+      }
+    }
+  </style>
+</head>
+
+<body class="bg-white">
+
+
+
+
+<!-- ==========================================
+     NAVBAR
+=========================================== -->
+
+<header id="navbar" class="navbar fixed top-0 left-0 w-full z-50 bg-white">
+
+  <div class="max-w-7xl mx-auto px-5 lg:px-6">
+
+    <div class="h-[82px] flex justify-between items-center">
+
+      <!-- LOGO -->
+      <a href="/index.html" class="flex items-center shrink-0">
+        <img
+          src="https://ik.imagekit.io/iuiy6mihw/global%20care/global_care_logo.jpeg"
+          alt="Global Care Hospital"
+          class="h-[60px] md:h-[68px] w-auto object-contain">
+      </a>
+
+      <!-- DESKTOP NAVIGATION -->
+      <nav class="hidden lg:flex items-center gap-7 text-[13px] font-semibold text-navy">
+
+        <a href="/index.html" data-nav-path="/index.html" class="nav-link hover:text-medical transition">
+          Home
+        </a>
+
+        <a href="/about.html" data-nav-path="/about.html" class="nav-link hover:text-medical transition">
+          About Us
+        </a>
+
+    <!-- SPECIALITIES DROPDOWN -->
+<div class="relative group">
+
+  <a href="/specialities.html"
+    class="flex items-center gap-1.5 hover:text-medical transition">
+    Specialities
+    <i class="fa-solid fa-chevron-down text-[10px] transition-transform duration-300 group-hover:rotate-180"></i>
+  </a>
+
+  <div class="absolute left-0 top-full pt-4 w-56 opacity-0 invisible
+    group-hover:opacity-100 group-hover:visible
+    transition-all duration-300 z-50">
+
+    <div class="bg-white rounded-xl shadow-xl border border-slate-100 py-3">
+
+      <a href="/cardiology.html" class="block px-5 py-2.5 text-sm hover:bg-mist hover:text-medical transition">Cardiology</a>
+      <a href="/neurology.html" class="block px-5 py-2.5 text-sm hover:bg-mist hover:text-medical transition">Neurology</a>
+      <a href="/orthopedics.html" class="block px-5 py-2.5 text-sm hover:bg-mist hover:text-medical transition">Orthopedics</a>
+      <a href="/pulmonology.html" class="block px-5 py-2.5 text-sm hover:bg-mist hover:text-medical transition">Pulmonology</a>
+      <a href="/oncology.html" class="block px-5 py-2.5 text-sm hover:bg-mist hover:text-medical transition">Oncology</a>
+      <a href="/pediatrics.html" class="block px-5 py-2.5 text-sm hover:bg-mist hover:text-medical transition">Pediatrics</a>
+      <a href="/gynecology.html" class="block px-5 py-2.5 text-sm hover:bg-mist hover:text-medical transition">Gynecology</a>
+      <a href="/ophthalmology.html" class="block px-5 py-2.5 text-sm hover:bg-mist hover:text-medical transition">Ophthalmology</a>
+
+    </div>
+  </div>
+</div>
+
+        <a href="/facilities.html" data-nav-path="/facilities.html" class="nav-link hover:text-medical transition">
+          Facilities
+        </a>
+
+        <a href="/index.html#packages" class="nav-link hover:text-medical transition">
+          Health Packages
+        </a>
+
+        <a href="/index.html#gallery" class="nav-link hover:text-medical transition">
+          Gallery
+        </a>
+
+        <a href="/contact.html"
+   class="nav-link is-active hover:text-medical transition">
+  Contact
+</a>
+
+      </nav>
+
+      <!-- DESKTOP BUTTONS -->
+      <div class="hidden lg:flex items-center gap-4">
+
+        <a href="tel:+919156005885" class="text-navy text-sm font-bold whitespace-nowrap">
+          <i class="fa-solid fa-phone-volume text-green mr-2"></i>
+          Emergency
+        </a>
+
+        <a href="/contact.html"
+          class="bg-navy text-white px-5 py-3 rounded-full text-xs font-bold hover:bg-medical transition whitespace-nowrap">
+          Book Appointment
+          <i class="fa-solid fa-arrow-right ml-2"></i>
+        </a>
+
+      </div>
+
+      <!-- MOBILE BUTTON -->
+      <button id="menuBtn"
+        type="button"
+        aria-label="Open navigation"
+        aria-expanded="false"
+        class="lg:hidden w-11 h-11 rounded-xl bg-mist text-navy text-xl flex items-center justify-center">
+
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+    </div>
+
+    <!-- MOBILE MENU -->
+    <div id="mobileMenu" class="hidden lg:hidden pb-5 bg-white max-h-[calc(100vh-82px)] overflow-y-auto">
+
+      <div class="border-t border-slate-100 pt-3 flex flex-col gap-1">
+
+        <a href="/index.html" data-nav-path="/index.html" class="mobile-link">
+          Home
+        </a>
+
+        <a href="/about.html" data-nav-path="/about.html" class="mobile-link">
+          About Us
+        </a>
+
+      <!-- MOBILE SPECIALITIES DROPDOWN -->
+<div class="mobile-specialities">
+
+  <button id="mobileSpecialitiesBtn"
+    type="button"
+    aria-expanded="false"
+    class="w-full flex items-center justify-between mobile-link text-left">
+
+    <span>Specialities</span>
+
+    <i id="mobileSpecialitiesIcon"
+      class="fa-solid fa-chevron-down text-xs transition-transform duration-300">
+    </i>
+
+  </button>
+
+  <div id="mobileSpecialitiesMenu"
+    class="hidden mt-1 ml-3 pl-3 border-l-2 border-[#2C86A5]">
+
+    <a href="/specialities.html"
+      class="block py-2.5 px-3 text-sm font-bold text-medical hover:bg-mist rounded-lg transition">
+      All Specialities
+    </a>
+
+    <a href="/cardiology.html" class="block py-2.5 px-3 text-sm text-slate-600 hover:text-medical hover:bg-mist rounded-lg transition">Cardiology</a>
+
+    <a href="/neurology.html" class="block py-2.5 px-3 text-sm text-slate-600 hover:text-medical hover:bg-mist rounded-lg transition">Neurology</a>
+
+    <a href="/orthopedics.html" class="block py-2.5 px-3 text-sm text-slate-600 hover:text-medical hover:bg-mist rounded-lg transition">Orthopedics</a>
+
+    <a href="/pulmonology.html" class="block py-2.5 px-3 text-sm text-slate-600 hover:text-medical hover:bg-mist rounded-lg transition">Pulmonology</a>
+
+    <a href="/oncology.html" class="block py-2.5 px-3 text-sm text-slate-600 hover:text-medical hover:bg-mist rounded-lg transition">Oncology</a>
+
+    <a href="/pediatrics.html" class="block py-2.5 px-3 text-sm text-slate-600 hover:text-medical hover:bg-mist rounded-lg transition">Pediatrics</a>
+
+    <a href="/gynecology.html" class="block py-2.5 px-3 text-sm text-slate-600 hover:text-medical hover:bg-mist rounded-lg transition">Gynecology</a>
+
+    <a href="/ophthalmology.html" class="block py-2.5 px-3 text-sm text-slate-600 hover:text-medical hover:bg-mist rounded-lg transition">Ophthalmology</a>
+
+  </div>
+</div>
+
+        <a href="/facilities.html" data-nav-path="/facilities.html" class="mobile-link">
+          Facilities
+        </a>
+
+        <a href="/index.html#packages" class="mobile-link">
+          Health Packages
+        </a>
+
+        <a href="/index.html#gallery" class="mobile-link">
+          Gallery
+        </a>
+
+        <a href="/contact.html" data-nav-path="/contact.html" class="mobile-link is-active">
+          Contact
+        </a>
+
+        <a href="/contact.html"
+          class="block mt-3 text-center bg-navy text-white py-3 rounded-xl text-sm font-bold">
+          Book Appointment
+          <i class="fa-solid fa-arrow-right ml-2"></i>
+        </a>
+
+        <a href="tel:+919156005885"
+  class="block mt-3 text-center bg-red hover:bg-[#d14349] text-white py-3 rounded-xl text-sm font-bold transition">
+  <i class="fa-solid fa-phone mr-2"></i>
+  Emergency Assistance
+</a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</header>
+
+<style>
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    color: #243746;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-heading {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  /* NAVBAR & SCROLL STATE */
+  .navbar,
+  #navbar {
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 25px rgba(16, 46, 64, 0.07);
+  }
+
+  #navbar.scrolled {
+    background: rgba(255, 255, 255, 0.97);
+    box-shadow: 0 8px 30px rgba(16, 46, 64, 0.09);
+  }
+
+  /* DESKTOP NAVIGATION */
+  .nav-link {
+    position: relative;
+    text-decoration: none !important;
+    transition: color 0.25s ease;
+  }
+
+  .nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -7px;
+    width: 0;
+    height: 2px;
+    background-color: #2C86A5;
+    transition: width 0.25s ease;
+  }
+
+  .nav-link:hover::after,
+  .nav-link.active::after,
+  .nav-link.is-active::after {
+    width: 100%;
+  }
+
+  .nav-link.active,
+  .nav-link.is-active,
+  .about-active,
+  .home-active,
+  .contact-active,
+  .specialities-active {
+    position: relative;
+    color: #2C86A5 !important;
+  }
+
+  .about-active::after,
+  .home-active::after,
+  .contact-active::after,
+  .specialities-active::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -7px;
+    width: 100%;
+    height: 2px;
+    background-color: #2C86A5;
+  }
+
+  /* MOBILE NAVIGATION */
+  .mobile-menu,
+  #mobileMenu {
+    max-height: calc(100vh - 82px);
+    overflow-y: auto;
+  }
+
+  .mobile-link {
+    display: block;
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #102E40;
+    text-decoration: none !important;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  .mobile-link:hover,
+  .mobile-link:active {
+    background-color: #F3F7F8;
+    color: #2C86A5;
+  }
+
+  .mobile-link.is-active {
+    color: #2C86A5 !important;
+    font-weight: 700;
+    background-color: #F3F7F8;
+    border-bottom: 2px solid #2C86A5;
+    border-radius: 10px 10px 0 0;
+  }
+
+  /* SECTION ACCENTS & HEROES */
+  .section-label {
+    color: #2C86A5;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+  }
+
+  .green-line {
+    height: 3px;
+    width: 48px;
+    background: #A9D66E;
+    border-radius: 10px;
+  }
+
+  .about-hero {
+    background:
+      linear-gradient(90deg, rgba(9, 35, 50, 0.94) 0%, rgba(9, 35, 50, 0.82) 48%, rgba(9, 35, 50, 0.35) 100%),
+      url('https://ik.imagekit.io/iuiy6mihw/global%20care/globalcare_reception.jpeg?updatedAt=1798370977625');
+    background-size: cover;
+    background-position: center;
+  }
+
+  .image-overlay {
+    background: linear-gradient(180deg, transparent 45%, rgba(8, 34, 48, 0.8) 100%);
+  }
+
+  /* CARDS & HOVERS */
+  .about-card {
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+  }
+
+  .about-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 45px rgba(16, 46, 64, 0.1);
+  }
+
+  .feature-icon,
+  .detail-icon {
+    transition: all 0.3s ease;
+  }
+
+  .about-card:hover .feature-icon {
+    background: #A9D66E;
+    color: #102E40;
+  }
+
+  .value-card {
+    border: 1px solid #e6eef0;
+    transition: all 0.3s ease;
+  }
+
+  .value-card:hover {
+    border-color: #A9D66E;
+    transform: translateY(-5px);
+  }
+
+  .contact-detail:hover .detail-icon {
+    background: #2C86A5;
+    color: #ffffff;
+  }
+
+  /* FORMS & MAP */
+  .form-control {
+    width: 100%;
+    border: 1px solid #DCE6EC;
+    background: #F8FAFB;
+    border-radius: 10px;
+    padding: 14px 16px;
+    outline: none;
+    font-size: 14px;
+    transition: 0.25s ease;
+    color: #243746;
+  }
+
+  .form-control:focus {
+    border-color: #2C86A5;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(44, 134, 165, 0.1);
+  }
+
+  .form-control::placeholder {
+    color: #94A3AD;
+  }
+
+  .map-frame iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+
+  /* BACK TO TOP */
+  #backToTop {
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s ease;
+  }
+
+  #backToTop.show {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  @media (max-width: 640px) {
+    .about-hero {
+      background-position: 62% center;
+    }
+  }
+</style>
+
+
+<!-- CONTACT HERO -->
+<section class="pt-[82px] bg-[#102E40] relative overflow-hidden">
+
+  <div class="absolute -right-32 -top-32 w-[500px] h-[500px] rounded-full border border-white/10"></div>
+  <div class="absolute -right-16 -top-16 w-[370px] h-[370px] rounded-full border border-white/10"></div>
+  <div class="absolute right-20 bottom-0 w-72 h-72 bg-medical/15 blur-[100px] rounded-full"></div>
+  <div class="absolute left-0 bottom-0 w-64 h-64 bg-green/10 blur-[90px] rounded-full"></div>
+
+  <div class="max-w-7xl mx-auto px-5 lg:px-6 relative">
+
+    <!-- Breadcrumb -->
+    <div class="pt-10 flex items-center gap-3 text-xs font-medium text-white/50" data-aos="fade-up">
+      <a href="index.html" class="hover:text-green transition">Home</a>
+      <i class="fa-solid fa-chevron-right text-[9px]"></i>
+      <span class="text-green">Contact Us</span>
+    </div>
+
+    <div class="grid lg:grid-cols-[1.1fr_.9fr] gap-12 lg:gap-20 items-center py-16 md:py-24">
+
+      <!-- LEFT CONTENT -->
+      <div data-aos="fade-right">
+
+        <div class="inline-flex items-center gap-3 border border-white/15 bg-white/5 rounded-full px-4 py-2 mb-8">
+          <span class="w-2 h-2 rounded-full bg-green"></span>
+          <span class="text-white/75 text-xs font-semibold uppercase tracking-[2px]">
+            We're Here to Help
+          </span>
+        </div>
+
+        <h1 class="text-white font-extrabold text-[42px] sm:text-5xl md:text-6xl lg:text-[68px] leading-[1.12] tracking-tight">
+          Let's Start a
+          <span class="block text-green">Conversation.</span>
+        </h1>
+
+        <p class="mt-7 text-white/65 text-base md:text-lg leading-8 max-w-xl">
+          Whether you need assistance, have a question or wish to connect with our hospital team, we're just a call or message away.
+        </p>
+
+        <div class="mt-9 flex flex-wrap gap-4">
+
+          <a href="#contact-form"
+             class="bg-green hover:bg-white hover:text-navy text-white px-7 py-4 rounded-lg text-sm font-bold transition">
+            Send an Enquiry
+            <i class="fa-solid fa-arrow-right ml-2"></i>
+          </a>
+
+          <a href="tel:+919156005885"
+             class="border border-white/25 hover:bg-white hover:text-navy text-white px-7 py-4 rounded-lg text-sm font-semibold transition">
+            <i class="fa-solid fa-phone mr-2"></i>
+            Call Our Team
+          </a>
+
+        </div>
+
+        <div class="mt-14 pt-7 border-t border-white/15 flex items-center gap-4">
+          <div class="w-11 h-11 rounded-full bg-white/10 text-green flex items-center justify-center">
+            <i class="fa-solid fa-heart-pulse"></i>
+          </div>
+
+          <p class="text-sm text-white/60">
+            <span class="text-white font-semibold">Global Care Hospital</span>
+            <span class="block mt-1">Your health, our priority.</span>
+          </p>
+        </div>
+
+      </div>
+
+
+      <!-- CONTACT DETAILS PANEL -->
+      <div class="relative" data-aos="fade-left">
+
+        <div class="bg-white rounded-2xl md:rounded-3xl p-7 sm:p-9 md:p-10 shadow-2xl relative z-10">
+
+          <div class="flex items-center justify-between mb-8">
+
+            <div>
+              <span class="text-medical text-[11px] font-bold uppercase tracking-[2px]">
+                Get in Touch
+              </span>
+              <h2 class="text-2xl font-extrabold text-navy mt-2">
+                Contact Details
+              </h2>
+            </div>
+
+            <div class="w-12 h-12 rounded-xl bg-mist text-medical flex items-center justify-center text-xl">
+              <i class="fa-solid fa-headset"></i>
+            </div>
+
+          </div>
+
+          <div class="space-y-6">
+
+            <a href="tel:+919156005885" class="contact-detail group flex items-start gap-4">
+
+              <div class="detail-icon w-12 h-12 shrink-0 rounded-xl bg-medical/10 text-medical flex items-center justify-center">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+
+              <div>
+                <p class="text-xs text-slate-400 font-semibold uppercase tracking-wider">Call Us</p>
+                <p class="text-navy font-bold mt-1 group-hover:text-medical transition">
+                  +91 91560 05885
+                </p>
+              </div>
+
+            </a>
+
+            <div class="h-px bg-slate-100"></div>
+
+            <a href="mailto:care@globalcarehospital.co.in" class="contact-detail group flex items-start gap-4">
+
+              <div class="detail-icon w-12 h-12 shrink-0 rounded-xl bg-green/15 text-green flex items-center justify-center">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+
+              <div class="min-w-0">
+                <p class="text-xs text-slate-400 font-semibold uppercase tracking-wider">Email Address</p>
+                <p class="text-navy font-bold mt-1 text-sm sm:text-base break-all group-hover:text-medical transition">
+                  care@globalcarehospital.co.in
+                </p>
+              </div>
+
+            </a>
+
+            <div class="h-px bg-slate-100"></div>
+
+            <a href="https://www.google.com/maps/search/?api=1&query=Global+Care+Hospital+Virar+West+Maharashtra"
+               target="_blank" rel="noopener noreferrer"
+               class="contact-detail group flex items-start gap-4">
+
+              <div class="detail-icon w-12 h-12 shrink-0 rounded-xl bg-red/10 text-red flex items-center justify-center">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+
+              <div>
+                <p class="text-xs text-slate-400 font-semibold uppercase tracking-wider">Our Location</p>
+                <p class="text-navy font-semibold mt-1 text-sm leading-6 group-hover:text-medical transition">
+                  Rustomjee L1, Evershine Global City, Virar West, Palghar, Maharashtra - 401303.
+                </p>
+              </div>
+
+            </a>
+
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-slate-100 flex items-center justify-between gap-3">
+
+            <p class="text-xs text-slate-500 font-medium">
+              Connect with our hospital
+            </p>
+
+            <a href="https://wa.me/919156005885"
+               target="_blank" rel="noopener noreferrer"
+               class="w-10 h-10 rounded-full bg-[#25D366] text-white flex items-center justify-center hover:scale-110 transition"
+               aria-label="WhatsApp">
+              <i class="fa-brands fa-whatsapp text-lg"></i>
+            </a>
+
+          </div>
+
+        </div>
+
+        <div class="absolute -bottom-4 -right-4 w-32 h-32 rounded-2xl bg-green/80 -z-0"></div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ENQUIRY SECTION -->
+<section id="contact-form" class="py-20 md:py-28 bg-mist relative overflow-hidden">
+
+  <div class="absolute -left-32 top-20 w-72 h-72 rounded-full bg-medical/10 blur-3xl"></div>
+  <div class="absolute -right-32 bottom-0 w-72 h-72 rounded-full bg-green/10 blur-3xl"></div>
+
+  <div class="max-w-7xl mx-auto px-5 lg:px-6 relative">
+
+    <div class="grid lg:grid-cols-[.8fr_1.2fr] gap-12 lg:gap-20 items-start">
+
+      <!-- FORM INTRODUCTION -->
+      <div class="lg:pt-8" data-aos="fade-right">
+
+        <span class="text-medical text-xs uppercase tracking-[3px] font-bold">
+          We're Listening
+        </span>
+
+        <h2 class="text-3xl md:text-4xl lg:text-5xl font-extrabold text-navy mt-5 leading-tight">
+          Tell Us What
+          <span class="text-medical">You Need.</span>
+        </h2>
+
+        <p class="text-slate-600 leading-8 mt-6">
+          Every enquiry matters. Share your details and let us know how we can assist you.
+        </p>
+
+        <div class="mt-10 p-6 rounded-2xl bg-navy text-white relative overflow-hidden">
+
+          <div class="absolute -right-8 -bottom-8 w-36 h-36 rounded-full border-[20px] border-white/5"></div>
+
+          <div class="relative">
+            <div class="w-11 h-11 rounded-xl bg-white/10 text-green flex items-center justify-center text-lg mb-5">
+              <i class="fa-solid fa-comments"></i>
+            </div>
+
+            <h3 class="font-bold text-lg">Have a quick question?</h3>
+
+            <p class="text-white/65 text-sm leading-7 mt-2">
+              You can also reach out to our team directly through WhatsApp.
+            </p>
+
+            <a href="https://wa.me/919156005885"
+               target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 mt-5 text-green font-bold text-sm hover:text-white transition">
+              Start a Conversation
+              <i class="fa-solid fa-arrow-right text-xs"></i>
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- FORM -->
+      <div class="bg-white rounded-2xl md:rounded-3xl shadow-xl shadow-navy/5 p-6 sm:p-9 md:p-11 border border-slate-100"
+           data-aos="fade-left">
+
+        <div class="mb-8">
+          <span class="text-green text-xs uppercase tracking-[2px] font-bold">
+            Contact Form
+          </span>
+
+          <h3 class="text-2xl md:text-3xl font-extrabold text-navy mt-3">
+            Send Your Enquiry
+          </h3>
+
+          <p class="text-slate-500 text-sm mt-2">
+            Fill in the information below and prepare your message.
+          </p>
+        </div>
+
+        <form id="enquiryForm" class="space-y-5">
+
+          <div class="grid sm:grid-cols-2 gap-5">
+
+            <div>
+              <label for="name" class="block text-sm font-semibold text-navy mb-2">
+                Full Name *
+              </label>
+
+              <input type="text" id="name" name="name"
+                     class="form-control"
+                     placeholder="Enter your name" required>
+            </div>
+
+            <div>
+              <label for="phone" class="block text-sm font-semibold text-navy mb-2">
+                Phone Number *
+              </label>
+
+              <input type="tel" id="phone" name="phone"
+                     class="form-control"
+                     placeholder="Enter your phone number"
+                     pattern="[0-9+\-\s]{10,15}" required>
+            </div>
+
+          </div>
+
+
+          <div class="grid sm:grid-cols-2 gap-5">
+
+            <div>
+              <label for="email" class="block text-sm font-semibold text-navy mb-2">
+                Email Address
+              </label>
+
+              <input type="email" id="email" name="email"
+                     class="form-control"
+                     placeholder="Enter your email">
+            </div>
+
+            <div>
+              <label for="subject" class="block text-sm font-semibold text-navy mb-2">
+                Enquiry Type *
+              </label>
+
+              <select id="subject" name="subject" class="form-control" required>
+                <option value="">Select enquiry type</option>
+                <option value="Appointment Enquiry">Appointment Enquiry</option>
+                <option value="General Enquiry">General Enquiry</option>
+                <option value="Hospital Services">Hospital Services</option>
+                <option value="Feedback">Feedback</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+
+          </div>
+
+
+          <div>
+            <label for="message" class="block text-sm font-semibold text-navy mb-2">
+              Your Message *
+            </label>
+
+            <textarea id="message" name="message" rows="5"
+                      class="form-control resize-none"
+                      placeholder="Write your message here..."
+                      required></textarea>
+          </div>
+
+
+          <button type="submit"
+            class="w-full sm:w-auto bg-navy hover:bg-medical text-white px-8 py-4 rounded-lg text-sm font-bold transition">
+
+            Submit Enquiry
+            <i class="fa-solid fa-arrow-right ml-2"></i>
+
+          </button>
+
+          <p class="text-xs text-slate-400 leading-5">
+            Please do not share sensitive medical or personal information through this general enquiry form.
+          </p>
+
+          <p id="formMessage" class="hidden text-sm font-semibold" aria-live="polite"></p>
+
+        </form>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- LOCATION SECTION -->
+<section class="py-20 md:py-24 bg-white">
+
+  <div class="max-w-7xl mx-auto px-5 lg:px-6">
+
+    <div class="grid lg:grid-cols-[.75fr_1.25fr] gap-10 lg:gap-16 items-center">
+
+      <!-- LOCATION CONTENT -->
+      <div data-aos="fade-right">
+
+        <span class="text-medical text-xs uppercase tracking-[3px] font-bold">
+          Find Our Location
+        </span>
+
+        <h2 class="text-3xl md:text-4xl font-extrabold text-navy mt-5 leading-tight">
+          We're Easy to
+          <span class="text-medical">Find.</span>
+        </h2>
+
+        <p class="text-slate-500 mt-5 leading-8">
+          Visit Global Care Hospital at Evershine Global City, Virar West.
+        </p>
+
+        <div class="mt-9 flex items-start gap-4">
+
+          <div class="w-12 h-12 rounded-xl bg-medical/10 text-medical flex items-center justify-center shrink-0">
+            <i class="fa-solid fa-location-dot"></i>
+          </div>
+
+          <div>
+            <h3 class="font-bold text-navy">Hospital Address</h3>
+            <p class="text-sm text-slate-500 mt-2 leading-7">
+              Rustomjee L1, Evershine Global City,<br>
+              Virar West, Palghar,<br>
+              Maharashtra - 401303.
+            </p>
+          </div>
+
+        </div>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=Global+Care+Hospital+Virar+West+Maharashtra"
+           target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-3 mt-8 bg-navy hover:bg-medical text-white px-6 py-4 rounded-lg text-sm font-semibold transition">
+
+          <i class="fa-solid fa-diamond-turn-right"></i>
+          Get Directions
+
+        </a>
+
+      </div>
+
+
+      <!-- MAP -->
+      <div class="relative" data-aos="fade-left">
+
+        <div class="absolute -top-3 -left-3 w-20 h-20 bg-green/20 rounded-xl"></div>
+
+        <div class="map-frame relative z-10 rounded-2xl overflow-hidden h-[320px] md:h-[420px] shadow-xl border-[6px] border-white">
+
+          <iframe
+            src="https://maps.google.com/maps?q=Global%20Care%20Hospital%20Virar%20West%20Maharashtra&t=&z=14&ie=UTF8&iwloc=&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Global Care Hospital location map">
+          </iframe>
+
+        </div>
+
+        <div class="absolute -bottom-3 -right-3 w-20 h-20 bg-medical/15 rounded-xl"></div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+
+  <!-- FOOTER -->
+<footer class="bg-[#102E40] text-white pt-16 pb-7">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12">
+
+      <!-- BRAND -->
+      <div class="lg:col-span-1">
+        <div class="bg-white rounded-xl inline-block p-2">
+          <img src="https://ik.imagekit.io/iuiy6mihw/global%20care/global_care_logo.jpeg"
+            alt="Global Care Hospital"
+            class="h-[65px] w-auto">
+        </div>
+
+        <p class="text-white/60 text-xs leading-7 mt-6 max-w-xs">
+          Your health, our priority. Committed to advanced healthcare,
+          trusted expertise and compassionate patient care.
+        </p>
+
+        <!-- SOCIAL LINKS -->
+        <div class="flex gap-3 mt-6">
+
+          <!-- Instagram -->
+          <a href="https://www.instagram.com/globalcarehospitalvirar/"
+            target="_blank" rel="noopener noreferrer"
+            aria-label="Instagram"
+            class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-sm hover:bg-green hover:text-navy transition">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+
+          <!-- WhatsApp -->
+          <a href="https://wa.me/919156005885"
+            target="_blank" rel="noopener noreferrer"
+            aria-label="WhatsApp"
+            class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-sm hover:bg-green hover:text-navy transition">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+
+          <!-- Location -->
+          <a href="https://www.google.com/maps/dir/?api=1&destination=RUSTOMJEE+L1%2C+Evershine+Global+City%2C+Rustomjee+Global+City%2C+Virar+West%2C+Vasai-Virar%2C+Palghar%2C+Maharashtra+401303"
+            target="_blank" rel="noopener noreferrer"
+            aria-label="Hospital Location"
+            class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-sm hover:bg-green hover:text-navy transition">
+            <i class="fa-solid fa-location-dot"></i>
+          </a>
+
+        </div>
+      </div>
+
+      <!-- QUICK LINKS -->
+      <div>
+        <h4 class="font-extrabold text-sm mb-6">Quick Links</h4>
+        <ul class="space-y-4 text-xs text-white/60">
+          <li><a href="#about" class="hover:text-green transition">About Us</a></li>
+          <li><a href="#specialities" class="hover:text-green transition">Medical Specialities</a></li>
+          <li><a href="#facilities" class="hover:text-green transition">Our Facilities</a></li>
+          <li><a href="#packages" class="hover:text-green transition">Health Packages</a></li>
+          <li><a href="#gallery" class="hover:text-green transition">Gallery</a></li>
+          <li><a href="#appointment" class="hover:text-green transition">Book Appointment</a></li>
+        </ul>
+      </div>
+
+      <!-- SERVICES -->
+      <div>
+        <h4 class="font-extrabold text-sm mb-6">Our Services</h4>
+        <ul class="space-y-4 text-xs text-white/60">
+          <li>Cardiology</li>
+          <li>Neurology</li>
+          <li>Orthopedics</li>
+          <li>Pulmonology</li>
+          <li>Oncology</li>
+          <li>Women's & Child Healthcare</li>
+        </ul>
+      </div>
+
+      <!-- CONTACT INFORMATION -->
+      <div>
+        <h4 class="font-extrabold text-sm mb-6">Contact Information</h4>
+        <ul class="space-y-5 text-xs text-white/60">
+
+          <li class="flex gap-3 items-start">
+            <i class="fa-solid fa-location-dot text-green mt-1"></i>
+            <span>
+              Rustomjee L1, Evershine Global City, Virar West,
+              Palghar, Maharashtra - 401303
+            </span>
+          </li>
+
+          <li class="flex gap-3 items-center">
+            <i class="fa-solid fa-phone text-green"></i>
+            <a href="tel:+919156005885" class="hover:text-green">
+              +91 91560 05885
+            </a>
+          </li>
+
+          <li class="flex gap-3 items-center">
+            <i class="fa-regular fa-envelope text-green"></i>
+            <a href="mailto:care@globalcarehospital.co.in"
+              class="hover:text-green break-all">
+              care@globalcarehospital.co.in
+            </a>
+          </li>
+
+          <li class="flex gap-3 items-center">
+            <i class="fa-solid fa-truck-medical text-red"></i>
+            <span>24/7 Emergency Assistance</span>
+          </li>
+
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- COPYRIGHT -->
+    <div class="border-t border-white/10 pt-7 flex flex-col md:flex-row justify-between gap-4 text-[11px] text-white/40">
+      <p>© 2026 Global Care Hospital. All Rights Reserved.</p>
+
+      <div class="flex gap-5">
+        <a href="#" class="hover:text-white">Privacy Policy</a>
+        <a href="#" class="hover:text-white">Terms & Conditions</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/919156005885"
+   target="_blank" rel="noopener noreferrer"
+   aria-label="Chat on WhatsApp"
+   class="fixed bottom-6 right-5 z-40 w-14 h-14 rounded-full bg-[#25D366] text-white text-2xl shadow-xl flex items-center justify-center hover:scale-110 transition">
+
+  <i class="fa-brands fa-whatsapp"></i>
+
+</a>
+
+
+<!-- BACK TO TOP -->
+<button id="backToTop"
+  aria-label="Back to top"
+  class="fixed bottom-24 right-6 z-40 w-12 h-12 rounded-full bg-navy text-white shadow-xl flex items-center justify-center hover:bg-medical transition opacity-0 invisible">
+
+  <i class="fa-solid fa-arrow-up"></i>
+
+</button>
+
+
+<!-- SCRIPTS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+
+    // ================= AOS =================
+    AOS.init({
+      duration: 850,
+      once: true,
+      offset: 70
+    });
+
+
+    // ================= MOBILE NAVIGATION =================
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    // Mobile Specialities Elements
+    const mobileSpecialitiesBtn =
+      document.getElementById('mobileSpecialitiesBtn');
+
+    const mobileSpecialitiesMenu =
+      document.getElementById('mobileSpecialitiesMenu');
+
+    const mobileSpecialitiesIcon =
+      document.getElementById('mobileSpecialitiesIcon');
+
+
+    // Close Mobile Menu
+    function closeMobileMenu() {
+
+      if (!mobileMenu || !menuBtn) return;
+
+      mobileMenu.classList.add('hidden');
+
+      menuBtn.setAttribute('aria-expanded', 'false');
+
+      menuBtn.innerHTML = '<i class="fa-solid fa-bars"></i>';
+
+      // Close Specialities Dropdown
+      if (mobileSpecialitiesMenu) {
+        mobileSpecialitiesMenu.classList.add('hidden');
+      }
+
+      if (mobileSpecialitiesBtn) {
+        mobileSpecialitiesBtn.setAttribute('aria-expanded', 'false');
+      }
+
+      if (mobileSpecialitiesIcon) {
+        mobileSpecialitiesIcon.classList.remove('rotate-180');
+      }
+    }
+
+
+    // Mobile Menu Toggle
+    if (menuBtn && mobileMenu) {
+
+      menuBtn.addEventListener('click', () => {
+
+        const isOpen = !mobileMenu.classList.contains('hidden');
+
+        if (isOpen) {
+          closeMobileMenu();
+        } else {
+          mobileMenu.classList.remove('hidden');
+
+          menuBtn.setAttribute('aria-expanded', 'true');
+
+          menuBtn.innerHTML = '<i class="fa-solid fa-xmark"></i>';
+        }
+
+      });
+
+      // Close after selecting a navigation link
+      mobileMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', closeMobileMenu);
+      });
+
+    }
+
+
+    // ================= MOBILE SPECIALITIES DROPDOWN =================
+    if (
+      mobileSpecialitiesBtn &&
+      mobileSpecialitiesMenu &&
+      mobileSpecialitiesIcon
+    ) {
+
+      mobileSpecialitiesBtn.addEventListener('click', () => {
+
+        const isOpening =
+          mobileSpecialitiesMenu.classList.contains('hidden');
+
+        mobileSpecialitiesMenu.classList.toggle('hidden');
+
+        mobileSpecialitiesBtn.setAttribute(
+          'aria-expanded',
+          String(isOpening)
+        );
+
+        mobileSpecialitiesIcon.classList.toggle(
+          'rotate-180',
+          isOpening
+        );
+
+      });
+
+    }
+
+
+    // ================= SCROLL BEHAVIOUR =================
+    const backToTop = document.getElementById('backToTop');
+
+    window.addEventListener('scroll', () => {
+
+      // Close mobile navigation on scroll
+      if (window.scrollY > 30) {
+        closeMobileMenu();
+      }
+
+      // Back to Top Visibility
+      if (backToTop) {
+
+        if (window.scrollY > 400) {
+          backToTop.classList.add('show');
+        } else {
+          backToTop.classList.remove('show');
+        }
+
+      }
+
+    }, { passive: true });
+
+
+    // ================= BACK TO TOP =================
+    if (backToTop) {
+
+      backToTop.addEventListener('click', () => {
+
+        window.scrollTo({
+          top: 0,
+          behavior: 'smooth'
+        });
+
+      });
+
+    }
+
+
+    // ================= ENQUIRY FORM =================
+    const enquiryForm = document.getElementById('enquiryForm');
+
+    if (enquiryForm) {
+
+      enquiryForm.addEventListener('submit', function (e) {
+
+        e.preventDefault();
+
+        const name = document.getElementById('name').value.trim();
+        const phone = document.getElementById('phone').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const subject = document.getElementById('subject').value;
+        const message = document.getElementById('message').value.trim();
+
+        const body =
+          `Name: ${name}\n` +
+          `Phone: ${phone}\n` +
+          `Email: ${email || 'Not provided'}\n` +
+          `Enquiry Type: ${subject}\n\n` +
+          `Message:\n${message}`;
+
+        const mailto =
+          `mailto:care@globalcarehospital.co.in?subject=${encodeURIComponent('Website Enquiry - ' + subject)}&body=${encodeURIComponent(body)}`;
+
+        const status = document.getElementById('formMessage');
+
+        if (status) {
+          status.classList.remove('hidden');
+          status.classList.add('text-medical');
+
+          status.textContent =
+            'Opening your email application to send the enquiry...';
+        }
+
+        window.location.href = mailto;
+
+      });
+
+    }
+
+  });
+</script>
+
+
+
+</body>
+</html>
